@@ -1,0 +1,48 @@
+@import url('https://fonts.googleapis.com/css2?family=Antonio:wght@700&family=Plus+Jakarta+Sans:wght@500;700;800&display=swap');
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --bg-dark: #0a0c10;
+    --card-dark: #121620;
+    --brand-cyan: #00d2ff;
+    --brand-blue: #3a7bd5;
+    --brand-purple: #8a2be2;
+  }
+
+  body {
+    background-color: var(--bg-dark);
+    color: #f8fafc;
+    overflow-x: hidden;
+    font-family: 'Plus Jakarta Sans', system-ui, sans-serif;
+  }
+}
+
+/* Font Jangkung Memanjang Fulin Layar */
+.font-stretched {
+  font-family: 'Antonio', sans-serif;
+  transform: scaleY(1.25);
+  display: inline-block;
+}
+
+.bg-gradient-mudapedia {
+  background: linear-gradient(135deg, #00d2ff 0%, #3a7bd5 50%, #8a2be2 100%);
+  -webkit-background-clip: text; /* Untuk Browser Webkit (Chrome, Safari, Edge) */
+  background-clip: text;         /* Properti Standar CSS (Menghilangkan Warning) */
+  -webkit-text-fill-color: transparent;
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+::-webkit-scrollbar-track {
+  background: #0a0c10;
+}
+::-webkit-scrollbar-thumb {
+  background: #1e293b;
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #00d2ff;
+}
