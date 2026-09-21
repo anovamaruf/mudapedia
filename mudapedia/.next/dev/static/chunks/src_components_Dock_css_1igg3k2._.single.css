@@ -1,0 +1,59 @@
+/* [project]/src/components/Dock.css [app-client] (css) */
+.dock-outer {
+  align-items: center;
+  max-width: 100%;
+  margin: 0 .5rem;
+  display: flex;
+}
+
+.dock-panel {
+  -webkit-backdrop-filter: blur(12px);
+  backdrop-filter: blur(12px);
+  background-color: #120f17bf;
+  border: 1px solid #ffffff14;
+  border-radius: 9999px;
+  align-items: center;
+  gap: .5rem;
+  width: fit-content;
+  height: 48px;
+  padding: .35rem .5rem;
+  display: flex;
+  position: relative;
+}
+
+.dock-item {
+  cursor: pointer;
+  white-space: nowrap;
+  background-color: #ffffff08;
+  border: 1px solid #ffffff14;
+  border-radius: 9999px;
+  outline: none;
+  justify-content: center;
+  align-items: center;
+  height: 36px;
+  padding: 0 1rem;
+  transition: border-color .2s, background-color .2s;
+  display: inline-flex;
+  position: relative;
+  overflow: hidden;
+  box-shadow: 0 4px 6px -1px #0003;
+}
+
+.dock-item:hover {
+  background-color: #00d2ff14;
+  border-color: #00d2ff66;
+}
+
+.dock-text-content {
+  letter-spacing: .05em;
+  color: #f8fafc;
+  -webkit-user-select: none;
+  user-select: none;
+  justify-content: center;
+  align-items: center;
+  font-size: .75rem;
+  font-weight: 700;
+  display: flex;
+}
+
+/*# sourceMappingURL=src_components_Dock_css_1igg3k2._.single.css.map*/

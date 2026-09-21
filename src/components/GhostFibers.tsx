@@ -1,5 +1,3 @@
-//komen
-//jierz
 "use client";
 import { useEffect, useRef } from 'react';
 import { Mesh, Program, Renderer, Triangle } from 'ogl';
@@ -208,7 +206,7 @@ export default function GhostFibers({
   vignette = 0.8,
   grain = 0.05,
   lightMode = false,
-  dpr = 1,
+  dpr,
   fps = 60,
   paused = false,
   className = ''
@@ -219,11 +217,15 @@ export default function GhostFibers({
     const container = containerRef.current;
     if (!container) return;
 
+    // Otomatis sesuaikan DPR (Device Pixel Ratio) untuk HP agar GPU tidak berat
+    const isMobile = typeof window !== 'undefined' && window.innerWidth < 768;
+    const targetDpr = dpr ?? (isMobile ? 1 : 1.5);
+
     const renderer = new Renderer({
       webgl: 2,
       alpha: false,
       antialias: false,
-      dpr: Math.min(Math.max(dpr, 0.5), 2)
+      dpr: Math.min(Math.max(targetDpr, 0.5), 2)
     });
     const gl = renderer.gl;
     const canvas = gl.canvas;
@@ -272,8 +274,8 @@ export default function GhostFibers({
     let elapsed = 0;
     let previousTime = performance.now();
     let lastRenderTime = 0;
-    let frameRate = 60;
-    let isPaused = false;
+    let frameRate = fps;
+    let isPaused = paused;
     let isVisible = true;
     let isPageVisible = !document.hidden;
     const reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)');
@@ -374,7 +376,7 @@ export default function GhostFibers({
       if (canvas.parentNode === container) container.removeChild(canvas);
       gl.getExtension('WEBGL_lose_context')?.loseContext();
     };
-  }, [dpr]);
+  }, [dpr, fps]);
 
   useEffect(() => {
     const container = containerRef.current;
@@ -405,6 +407,7 @@ export default function GhostFibers({
     uniforms.uBrightness.value = brightness;
     uniforms.uBlueBoost.value = blueBoost;
     uniforms.uVignette.value = vignette;
+    uniforms.uGrain.value,
     uniforms.uGrain.value = grain;
     uniforms.uLightMode.value = lightMode ? 1 : 0;
     context.setFps(fps);
@@ -436,8 +439,7 @@ export default function GhostFibers({
     grain,
     lightMode,
     fps,
-    paused,
-    dpr
+    paused
   ]);
 
   return <div ref={containerRef} className={`ghost-fibers-container ${className}`.trim()} />;
