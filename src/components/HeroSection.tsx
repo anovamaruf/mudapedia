@@ -44,7 +44,7 @@ export default function HeroSection() {
   return (
     <section
       ref={containerRef}
-      className="relative min-h-screen w-full flex flex-col justify-center items-center px-4 sm:px-12 md:px-20 overflow-x-clip bg-[#0a0c10] text-white pt-24 pb-20"
+      className="relative min-h-screen w-full flex flex-col justify-center items-center px-6 sm:px-12 md:px-20 overflow-x-clip bg-[#0a0c10] text-white pt-24 pb-20"
     >
       {/* Background Web3 Canvas Shader */}
       <div className="absolute inset-0 z-0 opacity-35 pointer-events-none">
@@ -74,7 +74,7 @@ export default function HeroSection() {
         </div>
 
         {/* Title Utama: Diperbesar dan dipanjangkan agar kakinya memanjang */}
-        <div className="hero-anim hero-title-stretched my-1 w-full max-w-full overflow-hidden flex justify-center">
+        <div className="hero-anim hero-title-stretched my-1 w-full flex justify-center">
           <DepthText
             text="MUDAPEDIA"
             layers={30}
@@ -84,7 +84,7 @@ export default function HeroSection() {
             tilt={10}
             pointerTracking={false}
             autoOrbit={false}
-            fontSize={isMobile ? "clamp(2.35rem, 11vw, 3.6rem)" : "clamp(5.5rem, 16.5vw, 14rem)"}
+            fontSize={isMobile ? "clamp(2.25rem, 10.5vw, 3.5rem)" : "clamp(5.5rem, 16.5vw, 14rem)"}
             fontWeight={900}
             shadow={true}
           />
