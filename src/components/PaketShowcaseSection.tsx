@@ -414,70 +414,22 @@ export default function PaketShowcaseSection() {
           </div>
         </div>
 
-        {isMobile ? (
-          <div className="space-y-4">
-            {currentNetwork.packages.map((pkg) => (
-              <div
-                key={pkg.id}
-                className="relative rounded-2xl bg-[#101622] border border-white/15 overflow-hidden p-5 space-y-3"
-              >
-                <div
-                  className="pointer-events-none absolute inset-0 bg-cover bg-center opacity-20"
-                  style={{ backgroundImage: `url("${pkg.image}")` }}
-                />
-                <div className="pointer-events-none absolute inset-0 bg-gradient-to-b from-[#0a0c10]/70 via-[#0a0c10]/85 to-[#0a0c10]/95" />
-
-                <div className="relative z-10 space-y-2.5">
-                  <div className="flex items-center justify-between gap-2">
-                    <span className="text-[11px] font-mono font-bold uppercase tracking-wider text-[#00d2ff]">
-                      {selectedNetwork}
-                    </span>
-                    <span className="text-sm font-extrabold text-[#00d2ff]">
-                      {pkg.priceText}
-                    </span>
-                  </div>
-
-                  <h3 className="text-xl font-black text-white leading-snug">
-                    {pkg.tierName}
-                  </h3>
-
-                  <p className="text-sm text-slate-200 leading-relaxed">
-                    {pkg.shortSummary}
-                  </p>
-
-                  <div className="pt-2">
-                    <button
-                      type="button"
-                      onClick={() =>
-                        setSelectedPkg({ network: selectedNetwork, data: pkg })
-                      }
-                      className="w-full py-2.5 px-4 rounded-xl text-sm font-black bg-[#00d2ff] text-[#0a0c10] hover:bg-white transition-colors cursor-pointer"
-                    >
-                      Beli Paket
-                    </button>
-                  </div>
-                </div>
-              </div>
-            ))}
-          </div>
-        ) : (
-          <div className="w-full overflow-hidden rounded-[18px]">
-            <AccordionGallery
-              key={selectedNetwork}
-              items={galleryItems}
-              defaultIndex={0}
-              accentColor="#00d2ff"
-              overlayColor="#0a0c10"
-              textColor="#ffffff"
-              expandRatio={0.46}
-              trigger="hover"
-              height={440}
-              gap={12}
-              radius={18}
-              onSelectItem={handleSelectGalleryItem}
-            />
-          </div>
-        )}
+        <div className="w-full rounded-[18px]">
+          <AccordionGallery
+            key={`${selectedNetwork}-${isMobile ? 'mobile' : 'desktop'}`}
+            items={galleryItems}
+            defaultIndex={0}
+            accentColor="#00d2ff"
+            overlayColor="#0a0c10"
+            textColor="#ffffff"
+            expandRatio={isMobile ? 0.62 : 0.46}
+            trigger={isMobile ? 'click' : 'hover'}
+            height={isMobile ? 540 : 440}
+            gap={isMobile ? 10 : 12}
+            radius={18}
+            onSelectItem={handleSelectGalleryItem}
+          />
+        </div>
       </div>
 
       {selectedPkg && (

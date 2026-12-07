@@ -89,8 +89,8 @@
   background:
     linear-gradient(
       180deg,
-      transparent 40%,
-      color-mix(in srgb, var(--ag-overlay) 84%, transparent) 100%
+      rgba(6, 0, 16, 0.25) 0%,
+      color-mix(in srgb, var(--ag-overlay) 88%, transparent) 100%
     ),
     color-mix(
       in srgb,
@@ -133,21 +133,23 @@
   color: var(--ag-text);
   font-family: inherit;
   font-weight: 700;
-  font-size: clamp(1.05rem, 1.45vw, 1.4rem);
+  font-size: clamp(1rem, 1.45vw, 1.4rem);
   letter-spacing: 0.01em;
-  white-space: nowrap;
-  overflow: hidden;
-  text-overflow: ellipsis;
+  line-height: 1.3;
+  white-space: normal;
+  word-break: break-word;
   opacity: 0;
-  text-shadow: 0 2px 14px rgba(0, 0, 0, 0.8);
+  text-shadow: 0 2px 14px rgba(0, 0, 0, 0.85);
 }
 
 .ag-panel__sub {
   color: rgba(241, 245, 249, 0.96);
-  font-size: clamp(0.92rem, 1.05vw, 1.05rem);
+  font-size: clamp(0.9rem, 1.05vw, 1.05rem);
   font-weight: 500;
   line-height: 1.5;
   max-width: 48ch;
+  white-space: normal;
+  word-break: break-word;
   opacity: 0;
   text-shadow: 0 2px 12px rgba(0, 0, 0, 0.85);
 }
@@ -155,10 +157,10 @@
 .ag-panel__cta {
   pointer-events: auto;
   align-self: flex-start;
-  margin-top: 2px;
+  margin-top: 4px;
   padding: 8px 16px;
   border-radius: 10px;
-  font-size: 0.85rem;
+  font-size: 0.875rem;
   font-weight: 700;
   background: var(--ag-accent);
   color: #0a0c10;
@@ -173,19 +175,37 @@
   transform: translateY(-1px);
 }
 
-@media (max-width: 520px) {
+@media (max-width: 767px) {
   .accordion-gallery {
     flex-direction: column;
     perspective: none;
     height: auto !important;
+    min-height: 620px;
   }
   .ag-panel {
-    min-height: 84px;
+    min-height: 160px;
     transform: none !important;
+  }
+  .ag-panel--active {
+    min-height: 240px;
+  }
+  .ag-panel__label {
+    position: relative;
+    left: auto;
+    right: auto;
+    bottom: auto;
+    padding: 16px;
+    align-items: flex-start;
+  }
+  .ag-panel__text {
+    font-size: 1.05rem;
+  }
+  .ag-panel__sub {
+    font-size: 0.92rem;
   }
   .accordion-gallery .ag-panel__media {
     width: 100%;
-    height: var(--ag-media-size);
+    height: 100%;
   }
 }
 
