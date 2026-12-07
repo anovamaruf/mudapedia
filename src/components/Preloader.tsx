@@ -1,50 +1,30 @@
 "use client";
-import { useEffect, useRef, useState } from "react";
+
+import React, { useRef, useState } from "react";
 import gsap from "gsap";
 import { ScrollTrigger } from "gsap/ScrollTrigger";
 import { useGSAP } from "@gsap/react";
 
 gsap.registerPlugin(ScrollTrigger);
 
-const ALUMNI_INTRO_DONE_KEY = "mudapedia_alumni_intro_done";
-
 export default function Preloader({ onComplete }: { onComplete?: () => void }) {
   const containerRef = useRef<HTMLDivElement>(null);
-  const [hidden, setHidden] = useState(false);
-  const [skipIntro, setSkipIntro] = useState<boolean | null>(null);
-
-  useEffect(() => {
-    let alreadyDone = false;
-    try {
-      alreadyDone = window.sessionStorage.getItem(ALUMNI_INTRO_DONE_KEY) === "1";
-    } catch {
-      alreadyDone = false;
-    }
-
-    if (alreadyDone) {
-      setSkipIntro(true);
-      setHidden(true);
-      requestAnimationFrame(() => {
-        ScrollTrigger.refresh();
-        onComplete?.();
-      });
-    } else {
-      setSkipIntro(false);
-    }
-  }, [onComplete]);
+  const [done, setDone] = useState(false);
 
   useGSAP(
     () => {
-      if (skipIntro !== false || !containerRef.current) return;
+      const root = containerRef.current;
+      if (!root) return;
+
+      gsap.set(".pusher-curtain", { width: "0%" });
+      gsap.set(".sub-text", { y: 16, opacity: 0 });
+      gsap.set(".preloader-ribbon", { scaleX: 0, opacity: 0 });
+      gsap.set(root, { yPercent: 0, opacity: 1 });
 
       const tl = gsap.timeline({
+        defaults: { ease: "power3.out" },
         onComplete: () => {
-          try {
-            window.sessionStorage.setItem(ALUMNI_INTRO_DONE_KEY, "1");
-          } catch {
-            // ignore storage error
-          }
-          setHidden(true);
+          setDone(true);
           requestAnimationFrame(() => {
             ScrollTrigger.refresh();
             onComplete?.();
@@ -54,55 +34,62 @@ export default function Preloader({ onComplete }: { onComplete?: () => void }) {
 
       tl.to(".pusher-curtain", {
         width: "100%",
-        duration: 1.2,
+        duration: 1.05,
         ease: "power2.inOut",
       })
-        .fromTo(
-          ".sub-text",
-          { y: 20, opacity: 0 },
-          { y: 0, opacity: 1, duration: 0.4, ease: "power3.out" },
-          "-=0.2"
-        )
-        .fromTo(
+        .to(
           ".preloader-ribbon",
-          { scaleX: 0, opacity: 0 },
-          { scaleX: 1, opacity: 1, duration: 0.6, ease: "power3.out", stagger: 0.1 },
-          "-=0.8"
+          {
+            scaleX: 1,
+            opacity: 1,
+            duration: 0.5,
+            stagger: 0.08,
+          },
+          "-=0.75"
         )
-        .to(containerRef.current, {
+        .to(
+          ".sub-text",
+          {
+            y: 0,
+            opacity: 1,
+            duration: 0.4,
+          },
+          "-=0.35"
+        )
+        .to(root, {
           yPercent: -100,
-          duration: 0.7,
+          duration: 0.65,
           ease: "power4.inOut",
           delay: 0.2,
         });
     },
-    { scope: containerRef, dependencies: [skipIntro] }
+    { scope: containerRef }
   );
 
-  if (hidden) return null;
+  if (done) return null;
 
   return (
     <div
       ref={containerRef}
-      className="fixed inset-0 z-[9999] flex bg-[#0a0c10] text-white overflow-hidden pointer-events-auto"
+      className="fixed inset-0 z-[9999] flex w-screen h-[100dvh] bg-[#0a0c10] text-white overflow-hidden select-none"
     >
       <div className="pusher-curtain relative h-full w-0 overflow-hidden bg-[#efece6] flex items-center justify-center border-r-4 sm:border-r-8 border-[#00d2ff] shadow-[0_0_50px_rgba(0,210,255,0.3)]">
         <div className="absolute inset-0 bg-[linear-gradient(to_right,#0000000a_1px,transparent_1px),linear-gradient(to_bottom,#0000000a_1px,transparent_1px)] bg-[size:24px_24px] sm:bg-[size:32px_32px] pointer-events-none" />
 
-        <div className="w-screen max-w-full flex-shrink-0 flex flex-col items-center justify-center gap-5 sm:gap-8 px-4 z-10 box-border">
+        <div className="w-full max-w-4xl flex-shrink-0 flex flex-col items-center justify-center gap-5 sm:gap-7 px-4 z-10 box-border">
           {/* Pita Atas */}
           <div className="preloader-ribbon w-3/4 max-w-sm h-[2px] sm:h-[3px] bg-gradient-to-r from-transparent via-[#00d2ff] to-transparent shadow-[0_0_15px_rgba(0,210,255,0.6)]" />
 
           {/* Judul Utama */}
           <div className="flex items-center justify-center w-full px-2">
-            <h1 className="font-stretched text-[11vw] sm:text-7xl md:text-8xl font-black tracking-tighter text-[#0a0c10] uppercase leading-none text-center select-none">
+            <h1 className="font-stretched text-[10.5vw] sm:text-6xl md:text-7xl lg:text-8xl font-black tracking-tight text-[#0a0c10] uppercase leading-none text-center">
               MUDA<span className="text-[#00d2ff]">PEDIA</span>
             </h1>
           </div>
 
           {/* Sub-Teks */}
           <div className="sub-text max-w-full px-2 text-center">
-            <p className="font-display text-[10px] sm:text-sm md:text-lg font-bold tracking-[0.18em] sm:tracking-[0.3em] text-[#0a0c10]/80 uppercase bg-white/70 backdrop-blur-md px-4 sm:px-6 py-2 rounded-full border border-black/10">
+            <p className="font-display text-[10px] sm:text-sm md:text-base font-bold tracking-[0.14em] sm:tracking-[0.28em] text-[#0a0c10]/85 uppercase bg-white/80 backdrop-blur-md px-4 sm:px-6 py-2 rounded-full border border-black/10">
               DIGITAL AGENCY &amp; WEB3 SOLUTIONS
             </p>
           </div>
