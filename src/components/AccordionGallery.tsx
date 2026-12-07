@@ -58,7 +58,7 @@ const AccordionGallery: React.FC<AccordionGalleryProps> = ({
   gap = 10,
   radius = 16,
   expandRatio = 0.52,
-  orientation = 'horizontal',
+  orientation,
   duration = 0.6,
   ease = 'power3.out',
   parallax = 0.5,
@@ -82,11 +82,31 @@ const AccordionGallery: React.FC<AccordionGalleryProps> = ({
   const firstRunRef = useRef(true);
   const mediaSizeRef = useRef(320);
 
-  const vertical = orientation === 'vertical';
+  const [isMobile, setIsMobile] = useState(false);
+
+  useEffect(() => {
+    const checkViewport = () => {
+      setIsMobile(window.innerWidth < 768);
+    };
+    checkViewport();
+    window.addEventListener('resize', checkViewport);
+    return () => window.removeEventListener('resize', checkViewport);
+  }, []);
+
+  const effectiveOrientation: 'horizontal' | 'vertical' =
+    orientation ?? (isMobile ? 'vertical' : 'horizontal');
+  const effectiveTrigger: 'hover' | 'click' = isMobile ? 'click' : trigger;
+  const effectiveTilt = isMobile ? 0 : tilt;
+
+  const vertical = effectiveOrientation === 'vertical';
   const count = items.length;
   const [active, setActive] = useState(() =>
     Math.min(Math.max(defaultIndex, 0), Math.max(count - 1, 0))
   );
+
+  useEffect(() => {
+    setActive(Math.min(Math.max(defaultIndex, 0), Math.max(count - 1, 0)));
+  }, [defaultIndex, count]);
 
   const prefersReduced =
     typeof window !== 'undefined' && window.matchMedia
@@ -115,7 +135,7 @@ const AccordionGallery: React.FC<AccordionGalleryProps> = ({
         const sub = subRefs.current[i];
         const cta = ctaRefs.current[i];
 
-        const rot = isActive ? 0 : i < active ? tilt : -tilt;
+        const rot = isActive ? 0 : i < active ? effectiveTilt : -effectiveTilt;
         const rotProp = vertical ? { rotateX: -rot } : { rotateY: rot };
 
         tl.to(panel, { flexGrow: isActive ? grow : 1, ...rotProp, duration: dur, ease }, 0);
@@ -169,7 +189,7 @@ const AccordionGallery: React.FC<AccordionGalleryProps> = ({
       duration,
       ease,
       vertical,
-      tilt,
+      effectiveTilt,
       parallax,
       grayscale,
       showLabels,
@@ -211,7 +231,7 @@ const AccordionGallery: React.FC<AccordionGalleryProps> = ({
   );
 
   const handleEnter = (i: number) => {
-    if (trigger === 'hover') setActive(i);
+    if (effectiveTrigger === 'hover') setActive(i);
   };
 
   const handleClick = (i: number, e: React.MouseEvent<HTMLElement>) => {
@@ -231,13 +251,19 @@ const AccordionGallery: React.FC<AccordionGalleryProps> = ({
     }
   };
 
+  const computedHeight = vertical
+    ? isMobile
+      ? Math.max(height + 160, 560)
+      : Math.round(height * 1.6)
+    : height;
+
   const rootStyle = {
     '--ag-accent': accentColor,
     '--ag-overlay': overlayColor,
     '--ag-text': textColor,
     '--ag-gap': `${gap}px`,
     '--ag-radius': `${radius}px`,
-    height: vertical ? `${Math.round(height * 1.6)}px` : `${height}px`,
+    height: `${computedHeight}px`,
   } as React.CSSProperties;
 
   return (
@@ -260,7 +286,10 @@ const AccordionGallery: React.FC<AccordionGalleryProps> = ({
             panelRefs.current[i] = el;
           },
           className: `ag-panel${isActive ? ' ag-panel--active' : ''}`,
-          style: { borderRadius: `${radius}px` },
+          style: {
+            borderRadius: `${radius}px`,
+            minHeight: vertical ? '88px' : undefined,
+          },
           onClick: (e: React.MouseEvent<HTMLElement>) => handleClick(i, e),
           onMouseEnter: () => handleEnter(i),
           onFocus: () => setActive(i),
