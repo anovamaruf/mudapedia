@@ -1,6 +1,6 @@
 'use client';
 
-import React, { useMemo, useState } from 'react';
+import React, { useEffect, useMemo, useState } from 'react';
 import AccordionGallery, { AccordionGalleryItem } from './AccordionGallery';
 
 type NetworkId = 'SOLANA' | 'SUI' | 'ETH' | 'BNB' | 'TRON';
@@ -336,10 +336,20 @@ const NETWORK_LIST: NetworkId[] = ['SOLANA', 'SUI', 'ETH', 'BNB', 'TRON'];
 
 export default function PaketShowcaseSection() {
   const [selectedNetwork, setSelectedNetwork] = useState<NetworkId>('SOLANA');
+  const [isMobile, setIsMobile] = useState(false);
   const [selectedPkg, setSelectedPkg] = useState<{
     network: NetworkId;
     data: PackageTierData;
   } | null>(null);
+
+  useEffect(() => {
+    const checkViewport = () => {
+      setIsMobile(window.innerWidth < 768);
+    };
+    checkViewport();
+    window.addEventListener('resize', checkViewport);
+    return () => window.removeEventListener('resize', checkViewport);
+  }, []);
 
   const currentNetwork = NETWORK_DATA[selectedNetwork];
 
@@ -370,15 +380,15 @@ export default function PaketShowcaseSection() {
   return (
     <section
       id="packages"
-      className="relative z-10 w-full bg-[#0a0c10] text-white py-20 px-6 md:px-16"
+      className="relative z-10 w-full bg-[#0a0c10] text-white py-14 sm:py-20 px-4 sm:px-6 md:px-16 overflow-x-clip"
     >
-      <div className="max-w-7xl mx-auto space-y-7">
+      <div className="max-w-7xl mx-auto space-y-6 sm:space-y-7">
         <div className="flex flex-col md:flex-row md:items-end md:justify-between gap-4">
           <div className="space-y-2">
-            <h2 className="text-3xl sm:text-5xl font-black uppercase tracking-tight text-white">
+            <h2 className="text-2xl sm:text-4xl md:text-5xl font-black uppercase tracking-tight text-white leading-tight break-words">
               PAKET LAYANAN MUDAPEDIA
             </h2>
-            <p className="text-slate-300 text-xs sm:text-sm md:text-base max-w-2xl">
+            <p className="text-slate-300 text-xs sm:text-sm md:text-base max-w-2xl leading-relaxed">
               Pilih jaringan lalu arahkan atau klik panel untuk melihat ringkasan paket dan tekan Beli Paket untuk detail fitur lengkap.
             </p>
           </div>
@@ -391,7 +401,7 @@ export default function PaketShowcaseSection() {
                   key={net}
                   type="button"
                   onClick={() => setSelectedNetwork(net)}
-                  className={`px-3.5 py-1.5 rounded-full text-xs font-mono font-bold transition-all cursor-pointer ${
+                  className={`px-3.5 py-2 sm:py-1.5 rounded-full text-xs font-mono font-bold transition-all cursor-pointer ${
                     active
                       ? 'bg-[#00d2ff] text-[#0a0c10]'
                       : 'bg-[#101622] text-slate-300 border border-white/15 hover:border-[#00d2ff]/50'
@@ -404,20 +414,22 @@ export default function PaketShowcaseSection() {
           </div>
         </div>
 
-        <AccordionGallery
-          key={selectedNetwork}
-          items={galleryItems}
-          defaultIndex={0}
-          accentColor="#00d2ff"
-          overlayColor="#0a0c10"
-          textColor="#ffffff"
-          expandRatio={0.46}
-          trigger="hover"
-          height={440}
-          gap={12}
-          radius={18}
-          onSelectItem={handleSelectGalleryItem}
-        />
+        <div className="w-full overflow-hidden rounded-[18px]">
+          <AccordionGallery
+            key={`${selectedNetwork}-${isMobile ? 'mobile' : 'desktop'}`}
+            items={galleryItems}
+            defaultIndex={0}
+            accentColor="#00d2ff"
+            overlayColor="#0a0c10"
+            textColor="#ffffff"
+            expandRatio={isMobile ? 0.56 : 0.46}
+            trigger={isMobile ? 'click' : 'hover'}
+            height={isMobile ? 380 : 440}
+            gap={isMobile ? 8 : 12}
+            radius={18}
+            onSelectItem={handleSelectGalleryItem}
+          />
+        </div>
       </div>
 
       {selectedPkg && (
@@ -426,7 +438,7 @@ export default function PaketShowcaseSection() {
           onClick={() => setSelectedPkg(null)}
         >
           <div
-            className="w-full max-w-xl rounded-2xl bg-[#101622] border border-[#00d2ff]/35 p-6 sm:p-7 text-white space-y-5 shadow-2xl max-h-[88vh] overflow-y-auto"
+            className="w-full max-w-xl rounded-2xl bg-[#101622] border border-[#00d2ff]/35 p-5 sm:p-7 text-white space-y-4 sm:space-y-5 shadow-2xl max-h-[88vh] overflow-y-auto"
             onClick={(e) => e.stopPropagation()}
           >
             <div className="flex items-start justify-between gap-4">
