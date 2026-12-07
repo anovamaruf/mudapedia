@@ -7,6 +7,10 @@ import DepthText from "./DepthText";
 import SplitFlapText from "./SplitFlapText";
 import StatsSection from "./StatsSection";
 
+// Disimpan dulu untuk dipindahkan ke section lain nantinya (belum ditampilkan di HeroSection)
+const HERO_DESCRIPTION_DRAFT =
+  "Kami adalah perusahaan rintisan di jantung ekosistem desentralisasi—menggabungkan teknologi arsitektur Web3 dan kreativitas strategi untuk mengakselerasi pertumbuhan bisnis Anda.";
+
 export default function HeroSection() {
   const containerRef = useRef<HTMLDivElement>(null);
 
@@ -25,10 +29,12 @@ export default function HeroSection() {
     );
   }, { scope: containerRef });
 
+  void HERO_DESCRIPTION_DRAFT;
+
   return (
     <section
       ref={containerRef}
-      className="relative min-h-screen w-full flex flex-col justify-center items-center px-6 overflow-hidden bg-[#0a0c10] text-white pt-16 pb-12"
+      className="relative min-h-screen w-full flex flex-col justify-center items-center px-6 sm:px-12 md:px-20 overflow-hidden bg-[#0a0c10] text-white pt-24 pb-20"
     >
       {/* Background Web3 Canvas Shader */}
       <div className="absolute inset-0 z-0 opacity-35 pointer-events-none">
@@ -43,17 +49,22 @@ export default function HeroSection() {
       </div>
 
       {/* Konten Hero */}
-      <div className="relative z-10 flex flex-col items-center text-center max-w-5xl">
+      <div className="relative z-10 flex flex-col items-center text-center max-w-6xl w-full mx-auto">
         
         {/* Badge Resmi */}
-        <div className="hero-anim inline-flex items-center gap-2 px-4 py-1.5 rounded-full border border-[#00d2ff]/30 bg-[#00d2ff]/5 backdrop-blur-md mb-6 shadow-[0_0_20px_rgba(0,210,255,0.15)]">
-          <span className="text-xs md:text-sm font-semibold tracking-wide text-slate-200 uppercase">
+        <div className="hero-anim inline-flex items-center gap-2.5 px-5 py-2 rounded-full border border-[#00d2ff]/30 bg-[#00d2ff]/5 backdrop-blur-md mb-6 shadow-[0_0_25px_rgba(0,210,255,0.15)]">
+          <img
+            src="/mudapedia-logo.png"
+            alt="PT Mudapedia Digital Indonesia"
+            className="w-5 h-5 object-contain shrink-0"
+          />
+          <span className="text-xs sm:text-sm font-semibold tracking-widest text-slate-200 uppercase">
             PT Mudapedia Digital Indonesia
           </span>
         </div>
 
-        {/* Title Utama */}
-        <div className="hero-anim my-2">
+        {/* Title Utama: Diperbesar dan dipanjangkan agar kakinya memanjang */}
+        <div className="hero-anim hero-title-stretched my-1 w-full">
           <DepthText
             text="MUDAPEDIA"
             layers={30}
@@ -61,67 +72,59 @@ export default function HeroSection() {
             faceColor="#ffffff"
             depthColor="#00d2ff"
             tilt={10}
-            pointerTracking={true}
-            autoOrbit={true}
-            fontSize="clamp(3.5rem, 11vw, 8rem)"
+            pointerTracking={false}
+            autoOrbit={false}
+            fontSize="clamp(5.5rem, 16.5vw, 14rem)"
             fontWeight={900}
             shadow={true}
           />
         </div>
 
-        {/* Sub-Headline (SplitFlapText) */}
-        <div className="hero-anim flex flex-col items-center gap-2 md:gap-3 mt-6 max-w-4xl w-full">
-          <SplitFlapText
-            words={['', 'KECEPATAN DALAM INDUSTRI']}
-            loop={false}
-            cycleDelay={2400}
-            flipDuration={0.06}
-            stagger={0.02}
-            textColor="#f8fafc"
-            tileColor="#121620"
-            fontSize="clamp(12px, 2.2vw, 22px)" 
-            padTo={25} 
-            tileRadius={4}
-            gap={3}
-            className="p-1"
-          />
-          
-          <SplitFlapText
-            words={['', 'WEB3, BLOCKCHAIN, DAN KRIPTO.']}
-            loop={false}
-            cycleDelay={2800}
-            flipDuration={0.06}
-            stagger={0.02}
-            textColor="#00d2ff"
-            tileColor="#121620"
-            fontSize="clamp(12px, 2.2vw, 22px)"
-            padTo={29}
-            tileRadius={4}
-            gap={3}
-            className="p-1"
-          />
-        </div>
+        {/* Area Bawah Title: Didekatkan ke title utama + tanpa kotak + Track Record menyamping */}
+        <div className="hero-anim hero-clean-flap mt-4 md:mt-6 flex flex-col items-center w-full max-w-4xl">
+          <div className="flex flex-col items-center gap-0 w-full">
+            <SplitFlapText
+              words={["", "KECEPATAN DALAM INDUSTRI"]}
+              loop={false}
+              cycleDelay={2400}
+              flipDuration={0.06}
+              stagger={0.02}
+              textColor="#f8fafc"
+              tileColor="transparent"
+              fontSize="clamp(14px, 1.9vw, 20px)"
+              padTo={24}
+              tileRadius={0}
+              gap={0}
+              className="p-0"
+            />
 
-       {/* Area Bawah: Deskripsi & Stats berdampingan */}
-        <div className="hero-anim flex flex-col md:flex-row items-center justify-between gap-8 mt-10 max-w-4xl w-full">
-          
-          {/* Teks Deskripsi Rata Kanan dengan ukuran yang diperbesar */}
-          <p className="flex-1 text-lg md:text-xl text-slate-200 leading-relaxed font-normal text-right">
-            Kami adalah perusahaan rintisan di jantung ekosistem desentralisasi—menggabungkan teknologi arsitektur Web3 dan kreativitas strategi untuk mengakselerasi pertumbuhan bisnis Anda.
-          </p>
-
-          {/* Stats Vertikal di sebelah kanan */}
-          <div className="w-full md:w-auto shrink-0">
-            <StatsSection />
+            <SplitFlapText
+              words={["", "WEB3, BLOCKCHAIN, DAN KRIPTO."]}
+              loop={false}
+              cycleDelay={2800}
+              flipDuration={0.06}
+              stagger={0.02}
+              textColor="#00d2ff"
+              tileColor="transparent"
+              fontSize="clamp(14px, 1.9vw, 20px)"
+              padTo={28}
+              tileRadius={0}
+              gap={0}
+              className="p-0"
+            />
           </div>
 
+          {/* Track Record menyamping (_ _ _) */}
+          <div className="hero-stats-row mt-5 w-full flex justify-center">
+            <StatsSection />
+          </div>
         </div>
 
         {/* Tombol CTA */}
-        <div className="hero-anim mt-10 flex flex-col sm:flex-row gap-4">
+        <div className="hero-anim mt-12 flex flex-col sm:flex-row gap-4">
           <a
             href="#services"
-            className="px-8 py-4 rounded-full bg-[#00d2ff] text-[#0a0c10] font-bold transition-all hover:bg-[#00b8e6] hover:shadow-[0_0_30px_rgba(0,210,255,0.4)] hover:scale-105 active:scale-95 text-center"
+            className="px-6 py-2.5 rounded-full bg-[#00d2ff] text-[#0a0c10] font-bold transition-all hover:bg-white hover:shadow-[0_0_25px_rgba(0,210,255,0.45)] hover:scale-105 active:scale-95 text-center tracking-wider uppercase text-xs"
           >
             Layanan Web3 Kami
           </a>
@@ -129,13 +132,50 @@ export default function HeroSection() {
             href="https://wa.me/6285119836002"
             target="_blank"
             rel="noopener noreferrer"
-            className="px-8 py-4 rounded-full border border-white/20 bg-white/5 backdrop-blur-md text-white font-medium hover:bg-white/10 transition-all hover:border-white/40 hover:scale-105 active:scale-95 text-center"
+            className="px-6 py-2.5 rounded-full border border-white/20 bg-white/5 backdrop-blur-md text-white font-medium hover:bg-white/15 transition-all hover:border-white/40 hover:scale-105 active:scale-95 text-center tracking-wider uppercase text-xs"
           >
             Konsultasi WhatsApp
           </a>
         </div>
 
       </div>
+
+      <style jsx>{`
+        .hero-title-stretched :global(> *) {
+          transform: scaleX(1.12) scaleY(1.08);
+          transform-origin: center center;
+        }
+
+        .hero-clean-flap :global(*) {
+          background: transparent !important;
+          background-color: transparent !important;
+          border-color: transparent !important;
+          box-shadow: none !important;
+          letter-spacing: -0.02em !important;
+          line-height: 1.15 !important;
+        }
+
+        .hero-clean-flap :global(> div > div) {
+          display: inline-flex !important;
+          justify-content: center !important;
+          gap: 0 !important;
+          width: auto !important;
+        }
+
+        .hero-stats-row :global(* > div),
+        .hero-stats-row :global(ul),
+        .hero-stats-row :global(.grid),
+        .hero-stats-row :global(.flex) {
+          display: flex !important;
+          flex-direction: row !important;
+          flex-wrap: wrap !important;
+          justify-content: center !important;
+          align-items: center !important;
+          gap: 0.5rem 1.5rem !important;
+          grid-template-columns: none !important;
+          width: auto !important;
+        }
+      `}</style>
     </section>
   );
 }

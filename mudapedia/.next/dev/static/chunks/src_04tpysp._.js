@@ -361,7 +361,6 @@ function DockItem({ onClick, mouseX, spring, distance, magnification, label, cla
             return val - rect.x - rect.width / 2;
         }
     }["DockItem.useTransform[mouseDistance]"]);
-    // Efek zoom/skala per item berdasarkan jarak kursor
     const scaleVal = (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$framer$2d$motion$2f$dist$2f$es$2f$value$2f$use$2d$transform$2e$mjs__$5b$app$2d$client$5d$__$28$ecmascript$29$__["useTransform"])(mouseDistance, [
         -distance,
         0,
@@ -394,12 +393,12 @@ function DockItem({ onClick, mouseX, spring, distance, magnification, label, cla
             children: label
         }, void 0, false, {
             fileName: "[project]/src/components/Dock.tsx",
-            lineNumber: 56,
+            lineNumber: 55,
             columnNumber: 7
         }, this)
     }, void 0, false, {
         fileName: "[project]/src/components/Dock.tsx",
-        lineNumber: 44,
+        lineNumber: 43,
         columnNumber: 5
     }, this);
 }
@@ -440,17 +439,17 @@ function Dock({ items, className = '', spring = {
                     label: item.label
                 }, index, false, {
                     fileName: "[project]/src/components/Dock.tsx",
-                    lineNumber: 86,
+                    lineNumber: 85,
                     columnNumber: 11
                 }, this))
         }, void 0, false, {
             fileName: "[project]/src/components/Dock.tsx",
-            lineNumber: 74,
+            lineNumber: 73,
             columnNumber: 7
         }, this)
     }, void 0, false, {
         fileName: "[project]/src/components/Dock.tsx",
-        lineNumber: 73,
+        lineNumber: 72,
         columnNumber: 5
     }, this);
 }
@@ -1575,7 +1574,7 @@ function HeroSection() {
     });
     return /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("section", {
         ref: containerRef,
-        className: "relative min-h-screen w-full flex flex-col justify-center items-center px-6 overflow-hidden bg-[#0a0c10] text-white pt-16 pb-12",
+        className: "relative min-h-screen w-full flex flex-col justify-center items-center px-6 sm:px-12 md:px-20 overflow-hidden bg-[#0a0c10] text-white pt-24 pb-20",
         children: [
             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
                 className: "absolute inset-0 z-0 opacity-35 pointer-events-none",
@@ -1597,12 +1596,12 @@ function HeroSection() {
                 columnNumber: 7
             }, this),
             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                className: "relative z-10 flex flex-col items-center text-center max-w-5xl",
+                className: "relative z-10 flex flex-col items-center text-center max-w-6xl w-full mx-auto",
                 children: [
                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                        className: "hero-anim inline-flex items-center gap-2 px-4 py-1.5 rounded-full border border-[#00d2ff]/30 bg-[#00d2ff]/5 backdrop-blur-md mb-6 shadow-[0_0_20px_rgba(0,210,255,0.15)]",
+                        className: "hero-anim inline-flex items-center gap-2 px-5 py-2 rounded-full border border-[#00d2ff]/30 bg-[#00d2ff]/5 backdrop-blur-md mb-8 shadow-[0_0_25px_rgba(0,210,255,0.15)]",
                         children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
-                            className: "text-xs md:text-sm font-semibold tracking-wide text-slate-200 uppercase",
+                            className: "text-xs sm:text-sm font-semibold tracking-widest text-slate-200 uppercase",
                             children: "PT Mudapedia Digital Indonesia"
                         }, void 0, false, {
                             fileName: "[project]/src/components/HeroSection.tsx",
@@ -1615,7 +1614,7 @@ function HeroSection() {
                         columnNumber: 9
                     }, this),
                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                        className: "hero-anim my-2",
+                        className: "hero-anim my-4 w-full",
                         children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$src$2f$components$2f$DepthText$2e$tsx__$5b$app$2d$client$5d$__$28$ecmascript$29$__["default"], {
                             text: "MUDAPEDIA",
                             layers: 30,
@@ -1623,9 +1622,9 @@ function HeroSection() {
                             faceColor: "#ffffff",
                             depthColor: "#00d2ff",
                             tilt: 10,
-                            pointerTracking: true,
-                            autoOrbit: true,
-                            fontSize: "clamp(3.5rem, 11vw, 8rem)",
+                            pointerTracking: false,
+                            autoOrbit: false,
+                            fontSize: "clamp(4rem, 12vw, 10rem)",
                             fontWeight: 900,
                             shadow: true
                         }, void 0, false, {
@@ -1639,7 +1638,7 @@ function HeroSection() {
                         columnNumber: 9
                     }, this),
                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                        className: "hero-anim flex flex-col items-center gap-2 md:gap-3 mt-6 max-w-4xl w-full",
+                        className: "hero-anim flex flex-col items-center gap-3 md:gap-4 mt-8 max-w-4xl w-full",
                         children: [
                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$src$2f$components$2f$SplitFlapText$2e$tsx__$5b$app$2d$client$5d$__$28$ecmascript$29$__["default"], {
                                 words: [
@@ -1690,10 +1689,10 @@ function HeroSection() {
                         columnNumber: 9
                     }, this),
                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                        className: "hero-anim flex flex-col md:flex-row items-center justify-between gap-8 mt-10 max-w-4xl w-full",
+                        className: "hero-anim flex flex-col md:flex-row items-center justify-between gap-12 mt-16 max-w-5xl w-full",
                         children: [
                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
-                                className: "flex-1 text-lg md:text-xl text-slate-200 leading-relaxed font-normal text-right",
+                                className: "flex-1 text-lg md:text-2xl text-slate-300 leading-relaxed font-light text-center md:text-right",
                                 children: "Kami adalah perusahaan rintisan di jantung ekosistem desentralisasi—menggabungkan teknologi arsitektur Web3 dan kreativitas strategi untuk mengakselerasi pertumbuhan bisnis Anda."
                             }, void 0, false, {
                                 fileName: "[project]/src/components/HeroSection.tsx",
@@ -1719,11 +1718,11 @@ function HeroSection() {
                         columnNumber: 9
                     }, this),
                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                        className: "hero-anim mt-10 flex flex-col sm:flex-row gap-4",
+                        className: "hero-anim mt-16 flex flex-col sm:flex-row gap-6",
                         children: [
                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("a", {
                                 href: "#services",
-                                className: "px-8 py-4 rounded-full bg-[#00d2ff] text-[#0a0c10] font-bold transition-all hover:bg-[#00b8e6] hover:shadow-[0_0_30px_rgba(0,210,255,0.4)] hover:scale-105 active:scale-95 text-center",
+                                className: "px-9 py-4 rounded-full bg-[#00d2ff] text-[#0a0c10] font-bold transition-all hover:bg-white hover:shadow-[0_0_35px_rgba(0,210,255,0.5)] hover:scale-105 active:scale-95 text-center tracking-wider uppercase text-sm",
                                 children: "Layanan Web3 Kami"
                             }, void 0, false, {
                                 fileName: "[project]/src/components/HeroSection.tsx",
@@ -1734,7 +1733,7 @@ function HeroSection() {
                                 href: "https://wa.me/6285119836002",
                                 target: "_blank",
                                 rel: "noopener noreferrer",
-                                className: "px-8 py-4 rounded-full border border-white/20 bg-white/5 backdrop-blur-md text-white font-medium hover:bg-white/10 transition-all hover:border-white/40 hover:scale-105 active:scale-95 text-center",
+                                className: "px-9 py-4 rounded-full border border-white/20 bg-white/5 backdrop-blur-md text-white font-medium hover:bg-white/15 transition-all hover:border-white/40 hover:scale-105 active:scale-95 text-center tracking-wider uppercase text-sm",
                                 children: "Konsultasi WhatsApp"
                             }, void 0, false, {
                                 fileName: "[project]/src/components/HeroSection.tsx",
@@ -2498,7 +2497,10 @@ var __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$lucide$2d$re
 var __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$lucide$2d$react$2f$dist$2f$esm$2f$icons$2f$lock$2e$mjs__$5b$app$2d$client$5d$__$28$ecmascript$29$__$3c$export__default__as__Lock$3e$__ = __turbopack_context__.i("[project]/node_modules/lucide-react/dist/esm/icons/lock.mjs [app-client] (ecmascript) <export default as Lock>");
 var __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$lucide$2d$react$2f$dist$2f$esm$2f$icons$2f$activity$2e$mjs__$5b$app$2d$client$5d$__$28$ecmascript$29$__$3c$export__default__as__Activity$3e$__ = __turbopack_context__.i("[project]/node_modules/lucide-react/dist/esm/icons/activity.mjs [app-client] (ecmascript) <export default as Activity>");
 var __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$lucide$2d$react$2f$dist$2f$esm$2f$icons$2f$settings$2e$mjs__$5b$app$2d$client$5d$__$28$ecmascript$29$__$3c$export__default__as__Settings$3e$__ = __turbopack_context__.i("[project]/node_modules/lucide-react/dist/esm/icons/settings.mjs [app-client] (ecmascript) <export default as Settings>");
-var __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$lucide$2d$react$2f$dist$2f$esm$2f$icons$2f$headset$2e$mjs__$5b$app$2d$client$5d$__$28$ecmascript$29$__$3c$export__default__as__Headset$3e$__ = __turbopack_context__.i("[project]/node_modules/lucide-react/dist/esm/icons/headset.mjs [app-client] (ecmascript) <export default as Headset>");
+var __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$lucide$2d$react$2f$dist$2f$esm$2f$icons$2f$layers$2e$mjs__$5b$app$2d$client$5d$__$28$ecmascript$29$__$3c$export__default__as__Layers$3e$__ = __turbopack_context__.i("[project]/node_modules/lucide-react/dist/esm/icons/layers.mjs [app-client] (ecmascript) <export default as Layers>");
+var __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$lucide$2d$react$2f$dist$2f$esm$2f$icons$2f$cpu$2e$mjs__$5b$app$2d$client$5d$__$28$ecmascript$29$__$3c$export__default__as__Cpu$3e$__ = __turbopack_context__.i("[project]/node_modules/lucide-react/dist/esm/icons/cpu.mjs [app-client] (ecmascript) <export default as Cpu>");
+var __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$lucide$2d$react$2f$dist$2f$esm$2f$icons$2f$globe$2e$mjs__$5b$app$2d$client$5d$__$28$ecmascript$29$__$3c$export__default__as__Globe$3e$__ = __turbopack_context__.i("[project]/node_modules/lucide-react/dist/esm/icons/globe.mjs [app-client] (ecmascript) <export default as Globe>");
+var __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$lucide$2d$react$2f$dist$2f$esm$2f$icons$2f$rocket$2e$mjs__$5b$app$2d$client$5d$__$28$ecmascript$29$__$3c$export__default__as__Rocket$3e$__ = __turbopack_context__.i("[project]/node_modules/lucide-react/dist/esm/icons/rocket.mjs [app-client] (ecmascript) <export default as Rocket>");
 ;
 var _s = __turbopack_context__.k.signature();
 "use client";
@@ -2517,21 +2519,19 @@ function ScrollStackSection() {
     (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f40$gsap$2f$react$2f$src$2f$index$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["useGSAP"])({
         "ScrollStackSection.useGSAP": ()=>{
             const cards = cardsRef.current.filter(Boolean);
-            // Timeline GSAP Pinning dengan Alur Transisi Rapi (3 Fase)
+            // Timeline GSAP Pinning dengan Alur Transisi Rapi (5 Fase Kartu)
             const tl = __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$gsap$2f$index$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__$3c$locals$3e$__["default"].timeline({
                 scrollTrigger: {
                     trigger: triggerRef.current,
                     start: "top top",
-                    end: "+=300%",
+                    end: "+=500%",
                     pin: true,
                     scrub: 1,
                     invalidateOnRefresh: true,
                     onUpdate: {
                         "ScrollStackSection.useGSAP.tl": (self)=>{
-                            // Total progress 0.0 s/d 1.0 dibagi 3 fase (karena ada 3 animasi di timeline)
-                            // Fase 1 (FlipCard) terjadi di progress 0.0 s/d 0.33
-                            // Kita picu flip di titik 0.15 (tengah-tengah Fase 1) agar selesai sebelum Fase 2
-                            if (self.progress > 0.15) {
+                            // Fase 1 (FlipCard) terjadi di awal progress
+                            if (self.progress > 0.1) {
                                 setIsFlipped(true);
                             } else {
                                 setIsFlipped(false);
@@ -2540,10 +2540,10 @@ function ScrollStackSection() {
                     }["ScrollStackSection.useGSAP.tl"]
                 }
             });
-            // FASE 1: Jeda Waktu untuk Animasi FlipCard (Tidak ada slide dari kanan dulu)
+            // FASE 1: Jeda Waktu untuk Animasi FlipCard (Kartu 1)
             tl.to(cards[0], {
                 duration: 1
-            }); // Dummy tween untuk menahan timeline selama Fase 1
+            });
             // FASE 2: Kartu 2 (Paket Ekosistem) Meluncur Masuk
             tl.fromTo(cards[1], {
                 xPercent: 100,
@@ -2562,7 +2562,7 @@ function ScrollStackSection() {
                 ease: "power2.out",
                 duration: 1
             }, "<");
-            // FASE 3: Kartu 3 (Tim Kami) Meluncur Masuk
+            // FASE 3: Kartu 3 (Solusi Web3 & Smart Contract) Meluncur Masuk
             tl.fromTo(cards[2], {
                 xPercent: 100,
                 opacity: 0,
@@ -2575,6 +2575,42 @@ function ScrollStackSection() {
                 duration: 1
             });
             tl.to(cards[1], {
+                scale: 0.92,
+                opacity: 0.2,
+                ease: "power2.out",
+                duration: 1
+            }, "<");
+            // FASE 4: Kartu 4 (Portofolio & Global Reach) Meluncur Masuk
+            tl.fromTo(cards[3], {
+                xPercent: 100,
+                opacity: 0,
+                scale: 0.9
+            }, {
+                xPercent: 0,
+                opacity: 1,
+                scale: 1,
+                ease: "power2.out",
+                duration: 1
+            });
+            tl.to(cards[2], {
+                scale: 0.92,
+                opacity: 0.2,
+                ease: "power2.out",
+                duration: 1
+            }, "<");
+            // FASE 5: Kartu 5 (Tim Kami & Hubungi) Meluncur Masuk
+            tl.fromTo(cards[4], {
+                xPercent: 100,
+                opacity: 0,
+                scale: 0.9
+            }, {
+                xPercent: 0,
+                opacity: 1,
+                scale: 1,
+                ease: "power2.out",
+                duration: 1
+            });
+            tl.to(cards[3], {
                 scale: 0.92,
                 opacity: 0.2,
                 ease: "power2.out",
@@ -2593,7 +2629,7 @@ function ScrollStackSection() {
         ref: triggerRef,
         className: "relative w-full h-screen bg-[#0a0c10] text-white overflow-hidden flex items-center justify-center",
         children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-            className: "relative w-full max-w-5xl h-[82vh] md:h-[75vh] px-4 flex items-center justify-center",
+            className: "relative w-full max-w-6xl h-[85vh] md:h-[80vh] px-6 flex items-center justify-center",
             children: [
                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
                     ref: addToRefs,
@@ -2603,668 +2639,613 @@ function ScrollStackSection() {
                         children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$src$2f$components$2f$FlipCard$2e$tsx__$5b$app$2d$client$5d$__$28$ecmascript$29$__["default"], {
                             flipped: isFlipped,
                             axis: "y",
-                            width: 1000,
-                            height: 550,
-                            radius: 24,
+                            width: 1100,
+                            height: 600,
+                            radius: 28,
                             background: "#121620",
                             glare: true,
                             glareOpacity: 0.2,
                             shadow: true,
                             shadowColor: "#000000",
                             className: "w-full h-full",
-                            /* SISI DEPAN: TENTANG KAMI */ front: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                                className: "w-full h-full p-6 md:p-10 flex flex-col justify-between border border-white/10 rounded-3xl bg-[#121620]/95 backdrop-blur-xl overflow-y-auto",
+                            /* SISI DEPAN */ front: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
+                                className: "w-full h-full p-8 md:p-14 flex flex-col justify-between border border-white/15 rounded-3xl bg-[#121620]/95 backdrop-blur-2xl overflow-y-auto",
                                 children: [
                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
                                         children: [
                                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                                                className: "inline-flex items-center gap-2 px-3 py-1 rounded-full border border-white/10 bg-white/5 mb-4",
-                                                children: [
-                                                    /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
-                                                        className: "w-2 h-2 rounded-full bg-[#00d2ff]"
-                                                    }, void 0, false, {
-                                                        fileName: "[project]/src/components/ScrollStackSection.tsx",
-                                                        lineNumber: 106,
-                                                        columnNumber: 23
-                                                    }, this),
-                                                    /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
-                                                        className: "text-xs font-medium text-slate-300",
-                                                        children: "Profil Perusahaan"
-                                                    }, void 0, false, {
-                                                        fileName: "[project]/src/components/ScrollStackSection.tsx",
-                                                        lineNumber: 107,
-                                                        columnNumber: 23
-                                                    }, this)
-                                                ]
-                                            }, void 0, true, {
-                                                fileName: "[project]/src/components/ScrollStackSection.tsx",
-                                                lineNumber: 105,
-                                                columnNumber: 21
-                                            }, this),
-                                            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                                                className: "flex items-center gap-3 mb-4",
+                                                className: "flex items-center gap-4 mb-6",
                                                 children: [
                                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                                                        className: "w-10 h-10 rounded-xl bg-[#00d2ff]/10 border border-[#00d2ff]/30 flex items-center justify-center text-[#00d2ff]",
+                                                        className: "w-12 h-12 rounded-2xl bg-[#00d2ff]/10 border border-[#00d2ff]/30 flex items-center justify-center text-[#00d2ff]",
                                                         children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$lucide$2d$react$2f$dist$2f$esm$2f$icons$2f$shield$2d$check$2e$mjs__$5b$app$2d$client$5d$__$28$ecmascript$29$__$3c$export__default__as__ShieldCheck$3e$__["ShieldCheck"], {
-                                                            size: 24
+                                                            size: 28
                                                         }, void 0, false, {
                                                             fileName: "[project]/src/components/ScrollStackSection.tsx",
-                                                            lineNumber: 112,
+                                                            lineNumber: 127,
                                                             columnNumber: 25
                                                         }, this)
                                                     }, void 0, false, {
                                                         fileName: "[project]/src/components/ScrollStackSection.tsx",
-                                                        lineNumber: 111,
+                                                        lineNumber: 126,
                                                         columnNumber: 23
                                                     }, this),
                                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("h2", {
-                                                        className: "text-2xl md:text-3xl font-black uppercase tracking-tight text-white",
+                                                        className: "text-3xl md:text-5xl font-black uppercase tracking-tight text-white",
                                                         children: "TENTANG KAMI"
                                                     }, void 0, false, {
                                                         fileName: "[project]/src/components/ScrollStackSection.tsx",
-                                                        lineNumber: 114,
+                                                        lineNumber: 129,
                                                         columnNumber: 23
                                                     }, this)
                                                 ]
                                             }, void 0, true, {
                                                 fileName: "[project]/src/components/ScrollStackSection.tsx",
-                                                lineNumber: 110,
+                                                lineNumber: 125,
                                                 columnNumber: 21
                                             }, this),
                                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                                                className: "space-y-4 text-slate-300 max-w-3xl leading-relaxed text-xs md:text-sm",
+                                                className: "space-y-6 text-slate-200 max-w-4xl leading-relaxed text-sm md:text-lg font-light",
                                                 children: [
                                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
                                                         children: [
                                                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("h3", {
-                                                                className: "text-[#00d2ff] font-bold text-[11px] uppercase tracking-widest mb-1",
-                                                                children: "• VISI"
+                                                                className: "text-[#00d2ff] font-bold text-xs uppercase tracking-[0.25em] mb-2",
+                                                                children: "• VISI UTAMA"
                                                             }, void 0, false, {
                                                                 fileName: "[project]/src/components/ScrollStackSection.tsx",
-                                                                lineNumber: 121,
+                                                                lineNumber: 136,
                                                                 columnNumber: 25
                                                             }, this),
                                                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
-                                                                className: "text-slate-400",
-                                                                children: "Kami menjadi Perusahaan Digital Agency yang terdepan dalam membantu para pebisnis mengembangkan usahanya."
+                                                                className: "text-slate-300",
+                                                                children: "Kami menjadi Perusahaan Digital Agency yang terdepan dalam membantu para pebisnis mengembangkan usahanya secara global."
                                                             }, void 0, false, {
                                                                 fileName: "[project]/src/components/ScrollStackSection.tsx",
-                                                                lineNumber: 122,
+                                                                lineNumber: 137,
                                                                 columnNumber: 25
                                                             }, this)
                                                         ]
                                                     }, void 0, true, {
                                                         fileName: "[project]/src/components/ScrollStackSection.tsx",
-                                                        lineNumber: 120,
+                                                        lineNumber: 135,
                                                         columnNumber: 23
                                                     }, this),
                                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
                                                         children: [
                                                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("h3", {
-                                                                className: "text-[#00d2ff] font-bold text-[11px] uppercase tracking-widest mb-1",
-                                                                children: "• MISI"
+                                                                className: "text-[#00d2ff] font-bold text-xs uppercase tracking-[0.25em] mb-2",
+                                                                children: "• MISI STRATEGIS"
                                                             }, void 0, false, {
                                                                 fileName: "[project]/src/components/ScrollStackSection.tsx",
-                                                                lineNumber: 128,
+                                                                lineNumber: 143,
                                                                 columnNumber: 25
                                                             }, this),
                                                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
-                                                                className: "text-slate-400",
-                                                                children: "Memahami bahwa era digital telah membuka pintu menuju peluang yang tak terbatas, dan kami hadir sebagai solusi yang cerdas dan terpercaya untuk membantu Anda mengembangkan bisnis dalam dunia yang terus berubah."
+                                                                className: "text-slate-300",
+                                                                children: "Memahami bahwa era digital membuka pintu peluang tak terbatas. Kami hadir sebagai solusi cerdas dan terpercaya untuk mengakselerasi bisnis Anda di dunia modern."
                                                             }, void 0, false, {
                                                                 fileName: "[project]/src/components/ScrollStackSection.tsx",
-                                                                lineNumber: 129,
+                                                                lineNumber: 144,
                                                                 columnNumber: 25
                                                             }, this)
                                                         ]
                                                     }, void 0, true, {
                                                         fileName: "[project]/src/components/ScrollStackSection.tsx",
-                                                        lineNumber: 127,
+                                                        lineNumber: 142,
                                                         columnNumber: 23
                                                     }, this)
                                                 ]
                                             }, void 0, true, {
                                                 fileName: "[project]/src/components/ScrollStackSection.tsx",
-                                                lineNumber: 119,
+                                                lineNumber: 134,
                                                 columnNumber: 21
                                             }, this)
                                         ]
                                     }, void 0, true, {
                                         fileName: "[project]/src/components/ScrollStackSection.tsx",
-                                        lineNumber: 104,
+                                        lineNumber: 123,
                                         columnNumber: 19
                                     }, this),
                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                                        className: "flex items-center justify-between text-[11px] text-slate-500 pt-4 border-t border-white/10 mt-4",
+                                        className: "flex items-center justify-between text-xs font-mono text-slate-400 pt-6 border-t border-white/10 mt-6",
                                         children: [
                                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
                                                 children: "PT Mudapedia Digital Indonesia"
                                             }, void 0, false, {
                                                 fileName: "[project]/src/components/ScrollStackSection.tsx",
-                                                lineNumber: 137,
+                                                lineNumber: 152,
                                                 columnNumber: 21
                                             }, this),
                                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
-                                                className: "text-[#00d2ff] font-mono animate-pulse",
-                                                children: "Scroll untuk Flip →"
+                                                className: "text-[#00d2ff] font-bold animate-pulse",
+                                                children: "Scroll untuk Membalik Kartu →"
                                             }, void 0, false, {
                                                 fileName: "[project]/src/components/ScrollStackSection.tsx",
-                                                lineNumber: 138,
+                                                lineNumber: 153,
                                                 columnNumber: 21
                                             }, this)
                                         ]
                                     }, void 0, true, {
                                         fileName: "[project]/src/components/ScrollStackSection.tsx",
-                                        lineNumber: 136,
+                                        lineNumber: 151,
                                         columnNumber: 19
                                     }, this)
                                 ]
                             }, void 0, true, {
                                 fileName: "[project]/src/components/ScrollStackSection.tsx",
-                                lineNumber: 103,
+                                lineNumber: 122,
                                 columnNumber: 17
                             }, this),
-                            /* SISI BELAKANG: KEUNGGULAN (KENAPA HARUS MUDAPEDIA) */ back: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                                className: "w-full h-full p-6 md:p-10 flex flex-col justify-between border border-[#00d2ff]/30 rounded-3xl bg-[#151a26]/95 backdrop-blur-xl overflow-y-auto",
+                            /* SISI BELAKANG */ back: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
+                                className: "w-full h-full p-8 md:p-14 flex flex-col justify-between border border-[#00d2ff]/30 rounded-3xl bg-[#151a26]/95 backdrop-blur-2xl overflow-y-auto",
                                 children: [
                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
                                         children: [
-                                            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                                                className: "inline-flex items-center gap-2 px-3 py-1 rounded-full border border-[#00d2ff]/30 bg-[#00d2ff]/10 mb-3",
-                                                children: [
-                                                    /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
-                                                        className: "w-2 h-2 rounded-full bg-[#00d2ff]"
-                                                    }, void 0, false, {
-                                                        fileName: "[project]/src/components/ScrollStackSection.tsx",
-                                                        lineNumber: 148,
-                                                        columnNumber: 23
-                                                    }, this),
-                                                    /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
-                                                        className: "text-xs font-medium text-[#00d2ff]",
-                                                        children: "Keunggulan Utama"
-                                                    }, void 0, false, {
-                                                        fileName: "[project]/src/components/ScrollStackSection.tsx",
-                                                        lineNumber: 149,
-                                                        columnNumber: 23
-                                                    }, this)
-                                                ]
-                                            }, void 0, true, {
-                                                fileName: "[project]/src/components/ScrollStackSection.tsx",
-                                                lineNumber: 147,
-                                                columnNumber: 21
-                                            }, this),
                                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("h2", {
-                                                className: "text-xl md:text-2xl font-black uppercase text-white mb-4",
-                                                children: "KENAPA SIH HARUS MEMILIH MUDAPEDIA?"
+                                                className: "text-2xl md:text-4xl font-black uppercase text-white mb-6",
+                                                children: "MENGAPA MEMILIH MUDAPEDIA?"
                                             }, void 0, false, {
                                                 fileName: "[project]/src/components/ScrollStackSection.tsx",
-                                                lineNumber: 152,
+                                                lineNumber: 163,
                                                 columnNumber: 21
                                             }, this),
                                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                                                className: "grid grid-cols-1 sm:grid-cols-2 gap-3",
+                                                className: "grid grid-cols-1 sm:grid-cols-2 gap-4",
                                                 children: [
                                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                                                        className: "p-3 rounded-xl bg-white/5 border border-white/5",
+                                                        className: "p-4 rounded-2xl bg-white/5 border border-white/10",
                                                         children: [
                                                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                                                                className: "flex items-center justify-between text-[#00d2ff] mb-1",
+                                                                className: "flex items-center justify-between text-[#00d2ff] mb-2",
                                                                 children: [
                                                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$lucide$2d$react$2f$dist$2f$esm$2f$icons$2f$zap$2e$mjs__$5b$app$2d$client$5d$__$28$ecmascript$29$__$3c$export__default__as__Zap$3e$__["Zap"], {
-                                                                        size: 18
+                                                                        size: 22
                                                                     }, void 0, false, {
                                                                         fileName: "[project]/src/components/ScrollStackSection.tsx",
-                                                                        lineNumber: 159,
+                                                                        lineNumber: 170,
                                                                         columnNumber: 27
                                                                     }, this),
                                                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
-                                                                        className: "text-[10px] font-mono font-bold text-slate-500",
+                                                                        className: "text-xs font-mono font-bold text-slate-400",
                                                                         children: "01"
                                                                     }, void 0, false, {
                                                                         fileName: "[project]/src/components/ScrollStackSection.tsx",
-                                                                        lineNumber: 160,
+                                                                        lineNumber: 171,
                                                                         columnNumber: 27
                                                                     }, this)
                                                                 ]
                                                             }, void 0, true, {
                                                                 fileName: "[project]/src/components/ScrollStackSection.tsx",
-                                                                lineNumber: 158,
+                                                                lineNumber: 169,
                                                                 columnNumber: 25
                                                             }, this),
                                                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("h4", {
-                                                                className: "font-bold text-white text-xs",
+                                                                className: "font-bold text-white text-sm md:text-base",
                                                                 children: "Teknologi Terdepan"
                                                             }, void 0, false, {
                                                                 fileName: "[project]/src/components/ScrollStackSection.tsx",
-                                                                lineNumber: 162,
+                                                                lineNumber: 173,
                                                                 columnNumber: 25
                                                             }, this),
                                                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
-                                                                className: "text-[11px] text-slate-400 mt-0.5",
-                                                                children: "Arsitektur Blockchain & Web3 terbaru."
+                                                                className: "text-xs md:text-sm text-slate-300 mt-1",
+                                                                children: "Arsitektur Blockchain & Web3 mutakhir."
                                                             }, void 0, false, {
                                                                 fileName: "[project]/src/components/ScrollStackSection.tsx",
-                                                                lineNumber: 163,
+                                                                lineNumber: 174,
                                                                 columnNumber: 25
                                                             }, this)
                                                         ]
                                                     }, void 0, true, {
                                                         fileName: "[project]/src/components/ScrollStackSection.tsx",
-                                                        lineNumber: 157,
+                                                        lineNumber: 168,
                                                         columnNumber: 23
                                                     }, this),
                                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                                                        className: "p-3 rounded-xl bg-white/5 border border-white/5",
+                                                        className: "p-4 rounded-2xl bg-white/5 border border-white/10",
                                                         children: [
                                                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                                                                className: "flex items-center justify-between text-[#00d2ff] mb-1",
+                                                                className: "flex items-center justify-between text-[#00d2ff] mb-2",
                                                                 children: [
                                                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$lucide$2d$react$2f$dist$2f$esm$2f$icons$2f$lock$2e$mjs__$5b$app$2d$client$5d$__$28$ecmascript$29$__$3c$export__default__as__Lock$3e$__["Lock"], {
-                                                                        size: 18
+                                                                        size: 22
                                                                     }, void 0, false, {
                                                                         fileName: "[project]/src/components/ScrollStackSection.tsx",
-                                                                        lineNumber: 168,
+                                                                        lineNumber: 179,
                                                                         columnNumber: 27
                                                                     }, this),
                                                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
-                                                                        className: "text-[10px] font-mono font-bold text-slate-500",
+                                                                        className: "text-xs font-mono font-bold text-slate-400",
                                                                         children: "02"
                                                                     }, void 0, false, {
                                                                         fileName: "[project]/src/components/ScrollStackSection.tsx",
-                                                                        lineNumber: 169,
+                                                                        lineNumber: 180,
                                                                         columnNumber: 27
                                                                     }, this)
                                                                 ]
                                                             }, void 0, true, {
                                                                 fileName: "[project]/src/components/ScrollStackSection.tsx",
-                                                                lineNumber: 167,
+                                                                lineNumber: 178,
                                                                 columnNumber: 25
                                                             }, this),
                                                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("h4", {
-                                                                className: "font-bold text-white text-xs",
+                                                                className: "font-bold text-white text-sm md:text-base",
                                                                 children: "Aman & Terpercaya"
                                                             }, void 0, false, {
                                                                 fileName: "[project]/src/components/ScrollStackSection.tsx",
-                                                                lineNumber: 171,
+                                                                lineNumber: 182,
                                                                 columnNumber: 25
                                                             }, this),
                                                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
-                                                                className: "text-[11px] text-slate-400 mt-0.5",
+                                                                className: "text-xs md:text-sm text-slate-300 mt-1",
                                                                 children: "Sistem keamanan berlapis smart contract."
                                                             }, void 0, false, {
                                                                 fileName: "[project]/src/components/ScrollStackSection.tsx",
-                                                                lineNumber: 172,
+                                                                lineNumber: 183,
                                                                 columnNumber: 25
                                                             }, this)
                                                         ]
                                                     }, void 0, true, {
                                                         fileName: "[project]/src/components/ScrollStackSection.tsx",
-                                                        lineNumber: 166,
+                                                        lineNumber: 177,
                                                         columnNumber: 23
                                                     }, this),
                                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                                                        className: "p-3 rounded-xl bg-white/5 border border-white/5",
+                                                        className: "p-4 rounded-2xl bg-white/5 border border-white/10",
                                                         children: [
                                                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                                                                className: "flex items-center justify-between text-[#00d2ff] mb-1",
+                                                                className: "flex items-center justify-between text-[#00d2ff] mb-2",
                                                                 children: [
                                                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$lucide$2d$react$2f$dist$2f$esm$2f$icons$2f$activity$2e$mjs__$5b$app$2d$client$5d$__$28$ecmascript$29$__$3c$export__default__as__Activity$3e$__["Activity"], {
-                                                                        size: 18
+                                                                        size: 22
                                                                     }, void 0, false, {
                                                                         fileName: "[project]/src/components/ScrollStackSection.tsx",
-                                                                        lineNumber: 177,
+                                                                        lineNumber: 188,
                                                                         columnNumber: 27
                                                                     }, this),
                                                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
-                                                                        className: "text-[10px] font-mono font-bold text-slate-500",
+                                                                        className: "text-xs font-mono font-bold text-slate-400",
                                                                         children: "03"
                                                                     }, void 0, false, {
                                                                         fileName: "[project]/src/components/ScrollStackSection.tsx",
-                                                                        lineNumber: 178,
+                                                                        lineNumber: 189,
                                                                         columnNumber: 27
                                                                     }, this)
                                                                 ]
                                                             }, void 0, true, {
                                                                 fileName: "[project]/src/components/ScrollStackSection.tsx",
-                                                                lineNumber: 176,
+                                                                lineNumber: 187,
                                                                 columnNumber: 25
                                                             }, this),
                                                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("h4", {
-                                                                className: "font-bold text-white text-xs",
+                                                                className: "font-bold text-white text-sm md:text-base",
                                                                 children: "Performa Optimal"
                                                             }, void 0, false, {
                                                                 fileName: "[project]/src/components/ScrollStackSection.tsx",
-                                                                lineNumber: 180,
+                                                                lineNumber: 191,
                                                                 columnNumber: 25
                                                             }, this),
                                                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
-                                                                className: "text-[11px] text-slate-400 mt-0.5",
-                                                                children: "Infrastruktur berkecepatan tinggi."
+                                                                className: "text-xs md:text-sm text-slate-300 mt-1",
+                                                                children: "Infrastruktur server berkecepatan tinggi."
                                                             }, void 0, false, {
                                                                 fileName: "[project]/src/components/ScrollStackSection.tsx",
-                                                                lineNumber: 181,
+                                                                lineNumber: 192,
                                                                 columnNumber: 25
                                                             }, this)
                                                         ]
                                                     }, void 0, true, {
                                                         fileName: "[project]/src/components/ScrollStackSection.tsx",
-                                                        lineNumber: 175,
+                                                        lineNumber: 186,
                                                         columnNumber: 23
                                                     }, this),
                                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                                                        className: "p-3 rounded-xl bg-white/5 border border-white/5",
+                                                        className: "p-4 rounded-2xl bg-white/5 border border-white/10",
                                                         children: [
                                                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                                                                className: "flex items-center justify-between text-[#00d2ff] mb-1",
+                                                                className: "flex items-center justify-between text-[#00d2ff] mb-2",
                                                                 children: [
                                                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$lucide$2d$react$2f$dist$2f$esm$2f$icons$2f$settings$2e$mjs__$5b$app$2d$client$5d$__$28$ecmascript$29$__$3c$export__default__as__Settings$3e$__["Settings"], {
-                                                                        size: 18
+                                                                        size: 22
                                                                     }, void 0, false, {
                                                                         fileName: "[project]/src/components/ScrollStackSection.tsx",
-                                                                        lineNumber: 186,
+                                                                        lineNumber: 197,
                                                                         columnNumber: 27
                                                                     }, this),
                                                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
-                                                                        className: "text-[10px] font-mono font-bold text-slate-500",
+                                                                        className: "text-xs font-mono font-bold text-slate-400",
                                                                         children: "04"
                                                                     }, void 0, false, {
                                                                         fileName: "[project]/src/components/ScrollStackSection.tsx",
-                                                                        lineNumber: 187,
+                                                                        lineNumber: 198,
                                                                         columnNumber: 27
                                                                     }, this)
                                                                 ]
                                                             }, void 0, true, {
                                                                 fileName: "[project]/src/components/ScrollStackSection.tsx",
-                                                                lineNumber: 185,
+                                                                lineNumber: 196,
                                                                 columnNumber: 25
                                                             }, this),
                                                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("h4", {
-                                                                className: "font-bold text-white text-xs",
+                                                                className: "font-bold text-white text-sm md:text-base",
                                                                 children: "Solusi Kustom"
                                                             }, void 0, false, {
                                                                 fileName: "[project]/src/components/ScrollStackSection.tsx",
-                                                                lineNumber: 189,
+                                                                lineNumber: 200,
                                                                 columnNumber: 25
                                                             }, this),
                                                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
-                                                                className: "text-[11px] text-slate-400 mt-0.5",
-                                                                children: "Dirancang spesifik mengikuti skala proyek."
+                                                                className: "text-xs md:text-sm text-slate-300 mt-1",
+                                                                children: "Disesuaikan dengan skala spesifik proyek."
                                                             }, void 0, false, {
                                                                 fileName: "[project]/src/components/ScrollStackSection.tsx",
-                                                                lineNumber: 190,
+                                                                lineNumber: 201,
                                                                 columnNumber: 25
                                                             }, this)
                                                         ]
                                                     }, void 0, true, {
                                                         fileName: "[project]/src/components/ScrollStackSection.tsx",
-                                                        lineNumber: 184,
+                                                        lineNumber: 195,
                                                         columnNumber: 23
                                                     }, this)
                                                 ]
                                             }, void 0, true, {
                                                 fileName: "[project]/src/components/ScrollStackSection.tsx",
-                                                lineNumber: 156,
-                                                columnNumber: 21
-                                            }, this),
-                                            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                                                className: "p-3 rounded-xl bg-white/5 border border-white/5 mt-3",
-                                                children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                                                    className: "flex items-center justify-between text-[#00d2ff]",
-                                                    children: [
-                                                        /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                                                            className: "flex items-center gap-2",
-                                                            children: [
-                                                                /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$lucide$2d$react$2f$dist$2f$esm$2f$icons$2f$headset$2e$mjs__$5b$app$2d$client$5d$__$28$ecmascript$29$__$3c$export__default__as__Headset$3e$__["Headset"], {
-                                                                    size: 16
-                                                                }, void 0, false, {
-                                                                    fileName: "[project]/src/components/ScrollStackSection.tsx",
-                                                                    lineNumber: 197,
-                                                                    columnNumber: 27
-                                                                }, this),
-                                                                /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("h4", {
-                                                                    className: "font-bold text-white text-xs",
-                                                                    children: "Support 24/7"
-                                                                }, void 0, false, {
-                                                                    fileName: "[project]/src/components/ScrollStackSection.tsx",
-                                                                    lineNumber: 198,
-                                                                    columnNumber: 27
-                                                                }, this)
-                                                            ]
-                                                        }, void 0, true, {
-                                                            fileName: "[project]/src/components/ScrollStackSection.tsx",
-                                                            lineNumber: 196,
-                                                            columnNumber: 25
-                                                        }, this),
-                                                        /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
-                                                            className: "text-[10px] font-mono font-bold text-slate-500",
-                                                            children: "05"
-                                                        }, void 0, false, {
-                                                            fileName: "[project]/src/components/ScrollStackSection.tsx",
-                                                            lineNumber: 200,
-                                                            columnNumber: 25
-                                                        }, this)
-                                                    ]
-                                                }, void 0, true, {
-                                                    fileName: "[project]/src/components/ScrollStackSection.tsx",
-                                                    lineNumber: 195,
-                                                    columnNumber: 23
-                                                }, this)
-                                            }, void 0, false, {
-                                                fileName: "[project]/src/components/ScrollStackSection.tsx",
-                                                lineNumber: 194,
+                                                lineNumber: 167,
                                                 columnNumber: 21
                                             }, this)
                                         ]
                                     }, void 0, true, {
                                         fileName: "[project]/src/components/ScrollStackSection.tsx",
-                                        lineNumber: 146,
+                                        lineNumber: 161,
                                         columnNumber: 19
                                     }, this),
                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                                        className: "flex items-center justify-between text-[11px] text-slate-500 pt-3 border-t border-white/10 mt-3",
+                                        className: "flex items-center justify-between text-xs font-mono text-slate-400 pt-4 border-t border-white/10 mt-4",
                                         children: [
                                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
                                                 children: "• PT Mudapedia Digital Indonesia"
                                             }, void 0, false, {
                                                 fileName: "[project]/src/components/ScrollStackSection.tsx",
-                                                lineNumber: 206,
+                                                lineNumber: 207,
                                                 columnNumber: 21
                                             }, this),
                                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
-                                                className: "text-[#00d2ff] font-mono animate-pulse",
-                                                children: "Lanjut Scroll →"
+                                                className: "text-[#00d2ff] font-bold animate-pulse",
+                                                children: "Lanjut Scroll ke Kartu Berikutnya ↓"
                                             }, void 0, false, {
                                                 fileName: "[project]/src/components/ScrollStackSection.tsx",
-                                                lineNumber: 207,
+                                                lineNumber: 208,
                                                 columnNumber: 21
                                             }, this)
                                         ]
                                     }, void 0, true, {
                                         fileName: "[project]/src/components/ScrollStackSection.tsx",
-                                        lineNumber: 205,
+                                        lineNumber: 206,
                                         columnNumber: 19
                                     }, this)
                                 ]
                             }, void 0, true, {
                                 fileName: "[project]/src/components/ScrollStackSection.tsx",
-                                lineNumber: 145,
+                                lineNumber: 160,
                                 columnNumber: 17
                             }, this)
                         }, void 0, false, {
                             fileName: "[project]/src/components/ScrollStackSection.tsx",
-                            lineNumber: 88,
+                            lineNumber: 107,
                             columnNumber: 13
                         }, this)
                     }, void 0, false, {
                         fileName: "[project]/src/components/ScrollStackSection.tsx",
-                        lineNumber: 87,
+                        lineNumber: 106,
                         columnNumber: 11
                     }, this)
                 }, void 0, false, {
                     fileName: "[project]/src/components/ScrollStackSection.tsx",
-                    lineNumber: 83,
+                    lineNumber: 105,
                     columnNumber: 9
                 }, this),
                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
                     ref: addToRefs,
-                    className: "absolute inset-0 w-full h-full p-6 md:p-10 rounded-3xl bg-[#161b26]/95 backdrop-blur-xl border border-[#00d2ff]/40 shadow-[0_20px_50px_rgba(0,0,0,0.9)] flex flex-col justify-between z-20",
+                    className: "absolute inset-0 w-full h-full p-8 md:p-14 rounded-3xl bg-[#161b26]/95 backdrop-blur-2xl border border-[#00d2ff]/40 shadow-[0_25px_60px_rgba(0,0,0,0.9)] flex flex-col justify-between z-20",
                     children: [
                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
                             children: [
                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
-                                    className: "text-xs font-mono font-bold tracking-widest text-[#00d2ff] uppercase",
-                                    children: "02 // PACKAGES"
+                                    className: "text-sm font-mono font-bold tracking-widest text-[#00d2ff] uppercase",
+                                    children: "02 // PACKAGES & ECOSYSTEM"
                                 }, void 0, false, {
                                     fileName: "[project]/src/components/ScrollStackSection.tsx",
-                                    lineNumber: 221,
+                                    lineNumber: 219,
                                     columnNumber: 13
                                 }, this),
                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("h3", {
-                                    className: "text-2xl md:text-4xl font-extrabold text-white mt-2",
+                                    className: "text-3xl md:text-5xl font-extrabold text-white mt-3",
                                     children: "Paket Ekosistem & Token Launch"
                                 }, void 0, false, {
                                     fileName: "[project]/src/components/ScrollStackSection.tsx",
-                                    lineNumber: 224,
+                                    lineNumber: 222,
                                     columnNumber: 13
                                 }, this),
                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
-                                    className: "text-slate-400 mt-3 max-w-2xl text-xs md:text-sm",
-                                    children: "Solusi end-to-end terstruktur untuk meluncurkan aset kripto, manajemen koin, serta pemasaran terarah."
+                                    className: "text-slate-300 mt-4 max-w-3xl text-sm md:text-base font-light leading-relaxed",
+                                    children: "Solusi end-to-end terstruktur untuk meluncurkan aset kripto, manajemen koin, serta pemasaran terarah secara profesional."
                                 }, void 0, false, {
                                     fileName: "[project]/src/components/ScrollStackSection.tsx",
-                                    lineNumber: 227,
+                                    lineNumber: 225,
                                     columnNumber: 13
                                 }, this),
                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                                    className: "grid grid-cols-1 md:grid-cols-2 gap-4 mt-6",
+                                    className: "grid grid-cols-1 md:grid-cols-2 gap-6 mt-8",
                                     children: [
                                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                                            className: "p-5 rounded-2xl bg-white/5 border border-white/10",
+                                            className: "p-6 rounded-2xl bg-white/5 border border-white/10",
                                             children: [
                                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("h4", {
-                                                    className: "text-lg font-bold text-[#00d2ff]",
+                                                    className: "text-xl font-bold text-[#00d2ff]",
                                                     children: "Paket Starter Web3"
                                                 }, void 0, false, {
                                                     fileName: "[project]/src/components/ScrollStackSection.tsx",
-                                                    lineNumber: 233,
+                                                    lineNumber: 231,
                                                     columnNumber: 17
                                                 }, this),
                                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
-                                                    className: "text-xs text-slate-300 mt-2",
-                                                    children: "Pembuatan smart contract token (Solana/EVM), setup pool likuiditas awal, serta landing page profesional."
+                                                    className: "text-sm text-slate-300 mt-3 leading-relaxed",
+                                                    children: "Pembuatan smart contract token (Solana/EVM), setup pool likuiditas awal, serta landing page eksklusif berstandar tinggi."
                                                 }, void 0, false, {
                                                     fileName: "[project]/src/components/ScrollStackSection.tsx",
-                                                    lineNumber: 234,
+                                                    lineNumber: 232,
                                                     columnNumber: 17
                                                 }, this)
                                             ]
                                         }, void 0, true, {
                                             fileName: "[project]/src/components/ScrollStackSection.tsx",
-                                            lineNumber: 232,
+                                            lineNumber: 230,
                                             columnNumber: 15
                                         }, this),
                                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                                            className: "p-5 rounded-2xl bg-white/5 border border-white/10",
+                                            className: "p-6 rounded-2xl bg-white/5 border border-white/10",
                                             children: [
                                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("h4", {
-                                                    className: "text-lg font-bold text-[#8a2be2]",
+                                                    className: "text-xl font-bold text-[#8a2be2]",
                                                     children: "Paket Enterprise Full-Suite"
                                                 }, void 0, false, {
                                                     fileName: "[project]/src/components/ScrollStackSection.tsx",
-                                                    lineNumber: 240,
+                                                    lineNumber: 238,
                                                     columnNumber: 17
                                                 }, this),
                                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
-                                                    className: "text-xs text-slate-300 mt-2",
-                                                    children: "Penyusunan Whitepaper teknis, manajemen market making, audit smart contract, dan kampanye media komunitas."
+                                                    className: "text-sm text-slate-300 mt-3 leading-relaxed",
+                                                    children: "Penyusunan Whitepaper teknis mendalam, manajemen market making, audit smart contract ketat, dan kampanye media komunitas global."
                                                 }, void 0, false, {
                                                     fileName: "[project]/src/components/ScrollStackSection.tsx",
-                                                    lineNumber: 241,
+                                                    lineNumber: 239,
                                                     columnNumber: 17
                                                 }, this)
                                             ]
                                         }, void 0, true, {
                                             fileName: "[project]/src/components/ScrollStackSection.tsx",
-                                            lineNumber: 239,
+                                            lineNumber: 237,
                                             columnNumber: 15
                                         }, this)
                                     ]
                                 }, void 0, true, {
                                     fileName: "[project]/src/components/ScrollStackSection.tsx",
-                                    lineNumber: 231,
+                                    lineNumber: 229,
                                     columnNumber: 13
                                 }, this)
                             ]
                         }, void 0, true, {
                             fileName: "[project]/src/components/ScrollStackSection.tsx",
-                            lineNumber: 220,
+                            lineNumber: 218,
                             columnNumber: 11
                         }, this),
                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                            className: "pt-4 border-t border-white/10 text-xs text-slate-400",
+                            className: "pt-6 border-t border-white/10 text-xs font-mono text-slate-400",
                             children: "• PT Mudapedia Digital Indonesia Web3 Solutions"
                         }, void 0, false, {
                             fileName: "[project]/src/components/ScrollStackSection.tsx",
-                            lineNumber: 248,
+                            lineNumber: 246,
                             columnNumber: 11
                         }, this)
                     ]
                 }, void 0, true, {
                     fileName: "[project]/src/components/ScrollStackSection.tsx",
-                    lineNumber: 216,
+                    lineNumber: 217,
                     columnNumber: 9
                 }, this),
                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
                     ref: addToRefs,
-                    className: "absolute inset-0 w-full h-full p-6 md:p-10 rounded-3xl bg-[#1a1528]/95 backdrop-blur-xl border border-[#8a2be2]/40 shadow-[0_20px_50px_rgba(0,0,0,0.9)] flex flex-col justify-between z-30",
+                    className: "absolute inset-0 w-full h-full p-8 md:p-14 rounded-3xl bg-[#151924]/95 backdrop-blur-2xl border border-white/15 shadow-[0_25px_60px_rgba(0,0,0,0.9)] flex flex-col justify-between z-30",
                     children: [
                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
                             children: [
                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
-                                    className: "text-xs font-mono font-bold tracking-widest text-[#8a2be2] uppercase",
-                                    children: "03 // OUR TEAM"
+                                    className: "text-sm font-mono font-bold tracking-widest text-[#00d2ff] uppercase",
+                                    children: "03 // BLOCKCHAIN INFRASTRUCTURE"
                                 }, void 0, false, {
                                     fileName: "[project]/src/components/ScrollStackSection.tsx",
-                                    lineNumber: 259,
+                                    lineNumber: 254,
                                     columnNumber: 13
                                 }, this),
                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("h3", {
-                                    className: "text-2xl md:text-4xl font-extrabold text-white mt-2",
-                                    children: "Tim Pengembang & Strategis"
+                                    className: "text-3xl md:text-5xl font-extrabold text-white mt-3",
+                                    children: "Arsitektur & Smart Contract"
                                 }, void 0, false, {
                                     fileName: "[project]/src/components/ScrollStackSection.tsx",
-                                    lineNumber: 262,
+                                    lineNumber: 257,
                                     columnNumber: 13
                                 }, this),
                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
-                                    className: "text-slate-400 mt-3 max-w-2xl text-xs md:text-sm",
-                                    children: "Diperkuat oleh jajaran teknisi blockchain, smart contract engineer, serta praktisi pemasaran digital berdedikasi tinggi di Banyuwangi, Jawa Timur."
+                                    className: "text-slate-300 mt-4 max-w-3xl text-sm md:text-base font-light leading-relaxed",
+                                    children: "Kami merancang infrastruktur terdesentralisasi yang tahan banting, cepat, dan aman dari berbagai potensi celah keamanan."
                                 }, void 0, false, {
                                     fileName: "[project]/src/components/ScrollStackSection.tsx",
-                                    lineNumber: 265,
+                                    lineNumber: 260,
                                     columnNumber: 13
                                 }, this),
                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                                    className: "grid grid-cols-1 sm:grid-cols-3 gap-4 mt-6",
+                                    className: "grid grid-cols-1 sm:grid-cols-3 gap-6 mt-8",
                                     children: [
                                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                                            className: "p-4 rounded-2xl bg-white/5 border border-white/10",
+                                            className: "p-5 rounded-2xl bg-white/5 border border-white/10",
                                             children: [
+                                                /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$lucide$2d$react$2f$dist$2f$esm$2f$icons$2f$cpu$2e$mjs__$5b$app$2d$client$5d$__$28$ecmascript$29$__$3c$export__default__as__Cpu$3e$__["Cpu"], {
+                                                    className: "text-[#00d2ff] mb-3",
+                                                    size: 28
+                                                }, void 0, false, {
+                                                    fileName: "[project]/src/components/ScrollStackSection.tsx",
+                                                    lineNumber: 266,
+                                                    columnNumber: 17
+                                                }, this),
                                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("h4", {
-                                                    className: "font-bold text-white text-sm",
-                                                    children: "Blockchain Engineer"
+                                                    className: "font-bold text-white text-base",
+                                                    children: "Custom Contract"
+                                                }, void 0, false, {
+                                                    fileName: "[project]/src/components/ScrollStackSection.tsx",
+                                                    lineNumber: 267,
+                                                    columnNumber: 17
+                                                }, this),
+                                                /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
+                                                    className: "text-xs md:text-sm text-slate-300 mt-2",
+                                                    children: "Pengembangan logika kontrak pintar sesuai kebutuhan bisnis."
+                                                }, void 0, false, {
+                                                    fileName: "[project]/src/components/ScrollStackSection.tsx",
+                                                    lineNumber: 268,
+                                                    columnNumber: 17
+                                                }, this)
+                                            ]
+                                        }, void 0, true, {
+                                            fileName: "[project]/src/components/ScrollStackSection.tsx",
+                                            lineNumber: 265,
+                                            columnNumber: 15
+                                        }, this),
+                                        /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
+                                            className: "p-5 rounded-2xl bg-white/5 border border-white/10",
+                                            children: [
+                                                /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$lucide$2d$react$2f$dist$2f$esm$2f$icons$2f$layers$2e$mjs__$5b$app$2d$client$5d$__$28$ecmascript$29$__$3c$export__default__as__Layers$3e$__["Layers"], {
+                                                    className: "text-[#00d2ff] mb-3",
+                                                    size: 28
                                                 }, void 0, false, {
                                                     fileName: "[project]/src/components/ScrollStackSection.tsx",
                                                     lineNumber: 271,
                                                     columnNumber: 17
                                                 }, this),
-                                                /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
-                                                    className: "text-xs text-[#00d2ff] mt-1",
-                                                    children: "Solana & Rust Specialist"
+                                                /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("h4", {
+                                                    className: "font-bold text-white text-base",
+                                                    children: "Cross-Chain Bridge"
                                                 }, void 0, false, {
                                                     fileName: "[project]/src/components/ScrollStackSection.tsx",
                                                     lineNumber: 272,
+                                                    columnNumber: 17
+                                                }, this),
+                                                /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
+                                                    className: "text-xs md:text-sm text-slate-300 mt-2",
+                                                    children: "Menghubungkan aset antar jaringan blockchain berbeda."
+                                                }, void 0, false, {
+                                                    fileName: "[project]/src/components/ScrollStackSection.tsx",
+                                                    lineNumber: 273,
                                                     columnNumber: 17
                                                 }, this)
                                             ]
@@ -3274,90 +3255,372 @@ function ScrollStackSection() {
                                             columnNumber: 15
                                         }, this),
                                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                                            className: "p-4 rounded-2xl bg-white/5 border border-white/10",
+                                            className: "p-5 rounded-2xl bg-white/5 border border-white/10",
                                             children: [
-                                                /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("h4", {
-                                                    className: "font-bold text-white text-sm",
-                                                    children: "Fullstack Developer"
-                                                }, void 0, false, {
-                                                    fileName: "[project]/src/components/ScrollStackSection.tsx",
-                                                    lineNumber: 275,
-                                                    columnNumber: 17
-                                                }, this),
-                                                /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
-                                                    className: "text-xs text-[#00d2ff] mt-1",
-                                                    children: "Next.js & GSAP Expert"
+                                                /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$lucide$2d$react$2f$dist$2f$esm$2f$icons$2f$lock$2e$mjs__$5b$app$2d$client$5d$__$28$ecmascript$29$__$3c$export__default__as__Lock$3e$__["Lock"], {
+                                                    className: "text-[#00d2ff] mb-3",
+                                                    size: 28
                                                 }, void 0, false, {
                                                     fileName: "[project]/src/components/ScrollStackSection.tsx",
                                                     lineNumber: 276,
                                                     columnNumber: 17
-                                                }, this)
-                                            ]
-                                        }, void 0, true, {
-                                            fileName: "[project]/src/components/ScrollStackSection.tsx",
-                                            lineNumber: 274,
-                                            columnNumber: 15
-                                        }, this),
-                                        /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                                            className: "p-4 rounded-2xl bg-white/5 border border-white/10",
-                                            children: [
+                                                }, this),
                                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("h4", {
-                                                    className: "font-bold text-white text-sm",
-                                                    children: "Crypto Marketer"
+                                                    className: "font-bold text-white text-base",
+                                                    children: "Security Audit"
                                                 }, void 0, false, {
                                                     fileName: "[project]/src/components/ScrollStackSection.tsx",
-                                                    lineNumber: 279,
+                                                    lineNumber: 277,
                                                     columnNumber: 17
                                                 }, this),
                                                 /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
-                                                    className: "text-xs text-[#8a2be2] mt-1",
-                                                    children: "Community Growth Manager"
+                                                    className: "text-xs md:text-sm text-slate-300 mt-2",
+                                                    children: "Pemeriksaan mendalam untuk meminimalisir celah eksploitasi."
                                                 }, void 0, false, {
                                                     fileName: "[project]/src/components/ScrollStackSection.tsx",
-                                                    lineNumber: 280,
+                                                    lineNumber: 278,
                                                     columnNumber: 17
                                                 }, this)
                                             ]
                                         }, void 0, true, {
                                             fileName: "[project]/src/components/ScrollStackSection.tsx",
-                                            lineNumber: 278,
+                                            lineNumber: 275,
                                             columnNumber: 15
                                         }, this)
                                     ]
                                 }, void 0, true, {
                                     fileName: "[project]/src/components/ScrollStackSection.tsx",
-                                    lineNumber: 269,
+                                    lineNumber: 264,
                                     columnNumber: 13
                                 }, this)
                             ]
                         }, void 0, true, {
                             fileName: "[project]/src/components/ScrollStackSection.tsx",
-                            lineNumber: 258,
+                            lineNumber: 253,
                             columnNumber: 11
                         }, this),
                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
-                            className: "pt-4 border-t border-white/10 text-xs text-slate-400",
-                            children: "• PT Mudapedia Digital Indonesia Core Team"
+                            className: "pt-6 border-t border-white/10 text-xs font-mono text-slate-400",
+                            children: "• PT Mudapedia Digital Indonesia Infrastructure"
                         }, void 0, false, {
                             fileName: "[project]/src/components/ScrollStackSection.tsx",
-                            lineNumber: 285,
+                            lineNumber: 283,
                             columnNumber: 11
                         }, this)
                     ]
                 }, void 0, true, {
                     fileName: "[project]/src/components/ScrollStackSection.tsx",
-                    lineNumber: 254,
+                    lineNumber: 252,
+                    columnNumber: 9
+                }, this),
+                /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
+                    ref: addToRefs,
+                    className: "absolute inset-0 w-full h-full p-8 md:p-14 rounded-3xl bg-[#181524]/95 backdrop-blur-2xl border border-[#8a2be2]/40 shadow-[0_25px_60px_rgba(0,0,0,0.9)] flex flex-col justify-between z-40",
+                    children: [
+                        /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
+                            children: [
+                                /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
+                                    className: "text-sm font-mono font-bold tracking-widest text-[#8a2be2] uppercase",
+                                    children: "04 // GLOBAL STRATEGY"
+                                }, void 0, false, {
+                                    fileName: "[project]/src/components/ScrollStackSection.tsx",
+                                    lineNumber: 291,
+                                    columnNumber: 13
+                                }, this),
+                                /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("h3", {
+                                    className: "text-3xl md:text-5xl font-extrabold text-white mt-3",
+                                    children: "Strategi Pemasaran Global"
+                                }, void 0, false, {
+                                    fileName: "[project]/src/components/ScrollStackSection.tsx",
+                                    lineNumber: 294,
+                                    columnNumber: 13
+                                }, this),
+                                /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
+                                    className: "text-slate-300 mt-4 max-w-3xl text-sm md:text-base font-light leading-relaxed",
+                                    children: "Membangun komunitas yang loyal dan terarah melalui pendekatan pemasaran digital modern berbasis data dan analisis tren kripto dunia."
+                                }, void 0, false, {
+                                    fileName: "[project]/src/components/ScrollStackSection.tsx",
+                                    lineNumber: 297,
+                                    columnNumber: 13
+                                }, this),
+                                /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
+                                    className: "grid grid-cols-1 md:grid-cols-2 gap-6 mt-8",
+                                    children: [
+                                        /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
+                                            className: "p-6 rounded-2xl bg-white/5 border border-white/10",
+                                            children: [
+                                                /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$lucide$2d$react$2f$dist$2f$esm$2f$icons$2f$globe$2e$mjs__$5b$app$2d$client$5d$__$28$ecmascript$29$__$3c$export__default__as__Globe$3e$__["Globe"], {
+                                                    className: "text-[#8a2be2] mb-3",
+                                                    size: 28
+                                                }, void 0, false, {
+                                                    fileName: "[project]/src/components/ScrollStackSection.tsx",
+                                                    lineNumber: 303,
+                                                    columnNumber: 17
+                                                }, this),
+                                                /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("h4", {
+                                                    className: "text-xl font-bold text-white",
+                                                    children: "Community Building"
+                                                }, void 0, false, {
+                                                    fileName: "[project]/src/components/ScrollStackSection.tsx",
+                                                    lineNumber: 304,
+                                                    columnNumber: 17
+                                                }, this),
+                                                /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
+                                                    className: "text-sm text-slate-300 mt-3 leading-relaxed",
+                                                    children: "Manajemen server Discord & Telegram aktif, moderasi 24/7, serta program insentif keterlibatan komunitas."
+                                                }, void 0, false, {
+                                                    fileName: "[project]/src/components/ScrollStackSection.tsx",
+                                                    lineNumber: 305,
+                                                    columnNumber: 17
+                                                }, this)
+                                            ]
+                                        }, void 0, true, {
+                                            fileName: "[project]/src/components/ScrollStackSection.tsx",
+                                            lineNumber: 302,
+                                            columnNumber: 15
+                                        }, this),
+                                        /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
+                                            className: "p-6 rounded-2xl bg-white/5 border border-white/10",
+                                            children: [
+                                                /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$lucide$2d$react$2f$dist$2f$esm$2f$icons$2f$rocket$2e$mjs__$5b$app$2d$client$5d$__$28$ecmascript$29$__$3c$export__default__as__Rocket$3e$__["Rocket"], {
+                                                    className: "text-[#8a2be2] mb-3",
+                                                    size: 28
+                                                }, void 0, false, {
+                                                    fileName: "[project]/src/components/ScrollStackSection.tsx",
+                                                    lineNumber: 310,
+                                                    columnNumber: 17
+                                                }, this),
+                                                /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("h4", {
+                                                    className: "text-xl font-bold text-white",
+                                                    children: "Growth Hacking"
+                                                }, void 0, false, {
+                                                    fileName: "[project]/src/components/ScrollStackSection.tsx",
+                                                    lineNumber: 311,
+                                                    columnNumber: 17
+                                                }, this),
+                                                /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
+                                                    className: "text-sm text-slate-300 mt-3 leading-relaxed",
+                                                    children: "Kampanye kolaborasi strategis dengan KOL (Key Opinion Leader) dan media partner internasional terkemuka."
+                                                }, void 0, false, {
+                                                    fileName: "[project]/src/components/ScrollStackSection.tsx",
+                                                    lineNumber: 312,
+                                                    columnNumber: 17
+                                                }, this)
+                                            ]
+                                        }, void 0, true, {
+                                            fileName: "[project]/src/components/ScrollStackSection.tsx",
+                                            lineNumber: 309,
+                                            columnNumber: 15
+                                        }, this)
+                                    ]
+                                }, void 0, true, {
+                                    fileName: "[project]/src/components/ScrollStackSection.tsx",
+                                    lineNumber: 301,
+                                    columnNumber: 13
+                                }, this)
+                            ]
+                        }, void 0, true, {
+                            fileName: "[project]/src/components/ScrollStackSection.tsx",
+                            lineNumber: 290,
+                            columnNumber: 11
+                        }, this),
+                        /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
+                            className: "pt-6 border-t border-white/10 text-xs font-mono text-slate-400",
+                            children: "• PT Mudapedia Digital Indonesia Global Growth"
+                        }, void 0, false, {
+                            fileName: "[project]/src/components/ScrollStackSection.tsx",
+                            lineNumber: 319,
+                            columnNumber: 11
+                        }, this)
+                    ]
+                }, void 0, true, {
+                    fileName: "[project]/src/components/ScrollStackSection.tsx",
+                    lineNumber: 289,
+                    columnNumber: 9
+                }, this),
+                /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
+                    ref: addToRefs,
+                    className: "absolute inset-0 w-full h-full p-8 md:p-14 rounded-3xl bg-[#1a1528]/95 backdrop-blur-2xl border border-[#8a2be2]/40 shadow-[0_25px_60px_rgba(0,0,0,0.9)] flex flex-col justify-between z-50",
+                    children: [
+                        /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
+                            children: [
+                                /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
+                                    className: "text-sm font-mono font-bold tracking-widest text-[#8a2be2] uppercase",
+                                    children: "05 // OUR EXPERTS"
+                                }, void 0, false, {
+                                    fileName: "[project]/src/components/ScrollStackSection.tsx",
+                                    lineNumber: 327,
+                                    columnNumber: 13
+                                }, this),
+                                /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("h3", {
+                                    className: "text-3xl md:text-5xl font-extrabold text-white mt-3",
+                                    children: "Tim Pengembang & Strategis"
+                                }, void 0, false, {
+                                    fileName: "[project]/src/components/ScrollStackSection.tsx",
+                                    lineNumber: 330,
+                                    columnNumber: 13
+                                }, this),
+                                /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
+                                    className: "text-slate-300 mt-4 max-w-3xl text-sm md:text-base font-light leading-relaxed",
+                                    children: "Diperkuat oleh jajaran teknisi blockchain, smart contract engineer, serta praktisi pemasaran digital berdedikasi tinggi."
+                                }, void 0, false, {
+                                    fileName: "[project]/src/components/ScrollStackSection.tsx",
+                                    lineNumber: 333,
+                                    columnNumber: 13
+                                }, this),
+                                /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
+                                    className: "grid grid-cols-1 sm:grid-cols-3 gap-6 mt-8",
+                                    children: [
+                                        /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
+                                            className: "p-6 rounded-2xl bg-white/5 border border-white/10",
+                                            children: [
+                                                /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("h4", {
+                                                    className: "font-bold text-white text-base md:text-lg",
+                                                    children: "Blockchain Engineer"
+                                                }, void 0, false, {
+                                                    fileName: "[project]/src/components/ScrollStackSection.tsx",
+                                                    lineNumber: 339,
+                                                    columnNumber: 17
+                                                }, this),
+                                                /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
+                                                    className: "text-sm text-[#00d2ff] mt-2 font-medium",
+                                                    children: "Solana & Rust Specialist"
+                                                }, void 0, false, {
+                                                    fileName: "[project]/src/components/ScrollStackSection.tsx",
+                                                    lineNumber: 340,
+                                                    columnNumber: 17
+                                                }, this),
+                                                /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
+                                                    className: "text-xs text-slate-400 mt-1",
+                                                    children: "Mengoptimalkan kecepatan transaksi dan keamanan aset."
+                                                }, void 0, false, {
+                                                    fileName: "[project]/src/components/ScrollStackSection.tsx",
+                                                    lineNumber: 341,
+                                                    columnNumber: 17
+                                                }, this)
+                                            ]
+                                        }, void 0, true, {
+                                            fileName: "[project]/src/components/ScrollStackSection.tsx",
+                                            lineNumber: 338,
+                                            columnNumber: 15
+                                        }, this),
+                                        /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
+                                            className: "p-6 rounded-2xl bg-white/5 border border-white/10",
+                                            children: [
+                                                /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("h4", {
+                                                    className: "font-bold text-white text-base md:text-lg",
+                                                    children: "Fullstack Developer"
+                                                }, void 0, false, {
+                                                    fileName: "[project]/src/components/ScrollStackSection.tsx",
+                                                    lineNumber: 344,
+                                                    columnNumber: 17
+                                                }, this),
+                                                /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
+                                                    className: "text-sm text-[#00d2ff] mt-2 font-medium",
+                                                    children: "Next.js & GSAP Expert"
+                                                }, void 0, false, {
+                                                    fileName: "[project]/src/components/ScrollStackSection.tsx",
+                                                    lineNumber: 345,
+                                                    columnNumber: 17
+                                                }, this),
+                                                /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
+                                                    className: "text-xs text-slate-400 mt-1",
+                                                    children: "Membangun antarmuka web interaktif berstandar global."
+                                                }, void 0, false, {
+                                                    fileName: "[project]/src/components/ScrollStackSection.tsx",
+                                                    lineNumber: 346,
+                                                    columnNumber: 17
+                                                }, this)
+                                            ]
+                                        }, void 0, true, {
+                                            fileName: "[project]/src/components/ScrollStackSection.tsx",
+                                            lineNumber: 343,
+                                            columnNumber: 15
+                                        }, this),
+                                        /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
+                                            className: "p-6 rounded-2xl bg-white/5 border border-white/10",
+                                            children: [
+                                                /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("h4", {
+                                                    className: "font-bold text-white text-base md:text-lg",
+                                                    children: "Crypto Marketer"
+                                                }, void 0, false, {
+                                                    fileName: "[project]/src/components/ScrollStackSection.tsx",
+                                                    lineNumber: 349,
+                                                    columnNumber: 17
+                                                }, this),
+                                                /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
+                                                    className: "text-sm text-[#8a2be2] mt-2 font-medium",
+                                                    children: "Community Growth Manager"
+                                                }, void 0, false, {
+                                                    fileName: "[project]/src/components/ScrollStackSection.tsx",
+                                                    lineNumber: 350,
+                                                    columnNumber: 17
+                                                }, this),
+                                                /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
+                                                    className: "text-xs text-slate-400 mt-1",
+                                                    children: "Mengelola ekspansi dan keterlibatan komunitas aktif."
+                                                }, void 0, false, {
+                                                    fileName: "[project]/src/components/ScrollStackSection.tsx",
+                                                    lineNumber: 351,
+                                                    columnNumber: 17
+                                                }, this)
+                                            ]
+                                        }, void 0, true, {
+                                            fileName: "[project]/src/components/ScrollStackSection.tsx",
+                                            lineNumber: 348,
+                                            columnNumber: 15
+                                        }, this)
+                                    ]
+                                }, void 0, true, {
+                                    fileName: "[project]/src/components/ScrollStackSection.tsx",
+                                    lineNumber: 337,
+                                    columnNumber: 13
+                                }, this)
+                            ]
+                        }, void 0, true, {
+                            fileName: "[project]/src/components/ScrollStackSection.tsx",
+                            lineNumber: 326,
+                            columnNumber: 11
+                        }, this),
+                        /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
+                            className: "flex items-center justify-between pt-6 border-t border-white/15 text-xs font-mono text-slate-400",
+                            children: [
+                                /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
+                                    children: "• PT Mudapedia Digital Indonesia Core Team"
+                                }, void 0, false, {
+                                    fileName: "[project]/src/components/ScrollStackSection.tsx",
+                                    lineNumber: 357,
+                                    columnNumber: 13
+                                }, this),
+                                /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
+                                    className: "text-[#8a2be2] font-bold",
+                                    children: "Terima Kasih Telah Menjelajah ✨"
+                                }, void 0, false, {
+                                    fileName: "[project]/src/components/ScrollStackSection.tsx",
+                                    lineNumber: 358,
+                                    columnNumber: 13
+                                }, this)
+                            ]
+                        }, void 0, true, {
+                            fileName: "[project]/src/components/ScrollStackSection.tsx",
+                            lineNumber: 356,
+                            columnNumber: 11
+                        }, this)
+                    ]
+                }, void 0, true, {
+                    fileName: "[project]/src/components/ScrollStackSection.tsx",
+                    lineNumber: 325,
                     columnNumber: 9
                 }, this)
             ]
         }, void 0, true, {
             fileName: "[project]/src/components/ScrollStackSection.tsx",
-            lineNumber: 80,
+            lineNumber: 102,
             columnNumber: 7
         }, this)
     }, void 0, false, {
         fileName: "[project]/src/components/ScrollStackSection.tsx",
-        lineNumber: 77,
+        lineNumber: 99,
         columnNumber: 5
     }, this);
 }

@@ -29,7 +29,6 @@ function DockItem({ onClick, mouseX, spring, distance, magnification, label, cla
     return val - rect.x - rect.width / 2;
   });
 
-  // Efek zoom/skala per item berdasarkan jarak kursor
   const scaleVal = useTransform(mouseDistance, [-distance, 0, distance], [1, 1.25, 1]);
   const scale = useSpring(scaleVal, spring);
 

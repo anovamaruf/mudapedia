@@ -3,11 +3,16 @@ import { useRef } from "react";
 import gsap from "gsap";
 import { useGSAP } from "@gsap/react";
 
-const PARTNERS = [
-  { name: "Nagapara", icon: "🌐" },
-  { name: "Gaswin Artha Suar", icon: "🌋" },
-  { name: "Digital Blockchain Indonesia", icon: "🌾" },
-  { name: "Official Pavo", icon: "🌀" },
+interface PartnerItem {
+  name: string;
+  logo: string;
+}
+
+const PARTNERS: PartnerItem[] = [
+  { name: "Nagapara", logo: "/partners/nagapara.webp" },
+  { name: "Gaswin Artha Suar", logo: "/partners/gasvin.webp" },
+  { name: "Digital Blockchain Indonesia", logo: "/partners/blockchain.webp" },
+  { name: "Official Pavo", logo: "/partners/pavo.webp" },
 ];
 
 export default function Marquee() {
@@ -30,9 +35,13 @@ export default function Marquee() {
       <div className="marquee-track flex gap-16 items-center text-white font-semibold text-base md:text-lg">
         {[...PARTNERS, ...PARTNERS, ...PARTNERS].map((partner, i) => (
           <div key={i} className="flex items-center gap-3">
-            {/* Circle Icon Badge */}
-            <div className="w-9 h-9 rounded-full bg-[#121822] border border-white/10 flex items-center justify-center text-sm shadow-sm">
-              {partner.icon}
+            {/* Logo Perusahaan */}
+            <div className="w-9 h-9 rounded-full bg-[#121822] border border-white/10 flex items-center justify-center shadow-sm overflow-hidden shrink-0">
+              <img
+                src={partner.logo}
+                alt={partner.name}
+                className="w-full h-full object-contain p-1"
+              />
             </div>
             {/* Nama Partner */}
             <span className="tracking-wide text-slate-100 font-bold">{partner.name}</span>

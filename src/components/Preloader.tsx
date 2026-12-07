@@ -1,14 +1,36 @@
 "use client";
-import { useRef } from "react";
+import { useRef, useState } from "react";
 import gsap from "gsap";
 import { useGSAP } from "@gsap/react";
 
+const ALUMNI_INTRO_DONE_KEY = "mudapedia_alumni_intro_done";
+
 export default function Preloader({ onComplete }: { onComplete?: () => void }) {
   const containerRef = useRef<HTMLDivElement>(null);
+  const [hidden, setHidden] = useState(false);
 
   useGSAP(() => {
+    let alreadyDone = false;
+    try {
+      alreadyDone = window.sessionStorage.getItem(ALUMNI_INTRO_DONE_KEY) === "1";
+    } catch {
+      alreadyDone = false;
+    }
+
+    if (alreadyDone) {
+      setHidden(true);
+      onComplete?.();
+      return;
+    }
+
     const tl = gsap.timeline({
       onComplete: () => {
+        try {
+          window.sessionStorage.setItem(ALUMNI_INTRO_DONE_KEY, "1");
+        } catch {
+          // ignore storage error
+        }
+        setHidden(true);
         if (onComplete) onComplete();
       },
     });
@@ -37,6 +59,8 @@ export default function Preloader({ onComplete }: { onComplete?: () => void }) {
       delay: 0.2,
     });
   }, { scope: containerRef });
+
+  if (hidden) return null;
 
   return (
     <div

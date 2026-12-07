@@ -29,9 +29,11 @@ export default function Navbar() {
       
       {/* Logo Brand */}
       <div className="flex items-center gap-2 cursor-pointer" onClick={() => window.scrollTo({ top: 0, behavior: 'smooth' })}>
-        <span className="w-8 h-8 rounded-lg bg-[#00d2ff] flex items-center justify-center font-black text-[#0a0c10]">
-          M
-        </span>
+        <img
+          src="/mudapedia-logo.png"
+          alt="PT Mudapedia Digital Indonesia"
+          className="w-8 h-8 object-contain shrink-0"
+        />
         <span className="font-extrabold tracking-wider text-white text-sm md:text-base">
           MUDAPEDIA
         </span>
